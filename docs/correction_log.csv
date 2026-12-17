@@ -1,0 +1,7 @@
+table,field,rule,affected_rows
+patients,sex,Trim and map approved category values,25
+encounters,payer,Trim and map approved category values,80
+encounters,waiting_minutes,Retain encounter; set missing/invalid measure to null (no imputation),160
+encounters,treatment_cost_inr,Retain encounter; set missing/invalid measure to null (no imputation),50
+encounters,billed_amount_inr,Retain encounter; set missing/invalid measure to null (no imputation),0
+daily_capacity,nursing_hours,Retain bed snapshot; null invalid worked/scheduled comparison,30

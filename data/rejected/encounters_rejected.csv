@@ -1,0 +1,611 @@
+encounter_id,patient_id,department_id,admission_date,discharge_date,encounter_type,acuity,payer,waiting_minutes,treatment_cost_inr,billed_amount_inr,rejection_reason
+E0033640,P010020,H01-D1,2024-12-18 00:00:00,2024-12-18 00:00:00,Outpatient,Routine,Private insurance,27.2,991.37,1315.05,Exact duplicate
+E0028493,P006271,H01-D3,2024-10-31 00:00:00,2024-11-09 00:00:00,Inpatient,Routine,Self-pay,28.2,46374.35,61820.27,Exact duplicate
+E0001029,P010986,H02-D4,2024-01-10 00:00:00,2024-01-15 00:00:00,Inpatient,Urgent,Self-pay,53.6,46479.58,52418.63,Exact duplicate
+E0067997,P006392,H03-D3,2025-11-18 00:00:00,2025-11-22 00:00:00,Inpatient,Routine,Private insurance,49.6,31318.71,32909.04,Exact duplicate
+E0036096,P008952,H02-D3,2025-01-08 00:00:00,2025-01-11 00:00:00,Inpatient,Urgent,Government scheme,27.0,28543.14,38267.19,Exact duplicate
+E0071825,P002971,H02-D5,2025-12-21 00:00:00,2025-12-21 00:00:00,Outpatient,Routine,Government scheme,32.5,854.96,1142.14,Exact duplicate
+E0015311,P010893,H03-D5,2024-05-30 00:00:00,2024-06-01 00:00:00,Inpatient,Urgent,Private insurance,35.5,10617.97,11334.66,Exact duplicate
+E0049622,P003501,H03-D1,2025-05-12 00:00:00,2025-05-22 00:00:00,Inpatient,Routine,Private insurance,47.3,49433.82,53983.33,Exact duplicate
+E0018500,P010151,H03-D2,2024-07-07 00:00:00,2024-07-13 00:00:00,Inpatient,Urgent,Self-pay,28.8,55618.16,72399.52,Exact duplicate
+E0065215,P006331,H01-D3,2025-10-24 00:00:00,2025-10-24 00:00:00,Outpatient,Routine,Government scheme,54.1,935.62,1358.95,Exact duplicate
+E0001915,P005917,H01-D3,2024-01-18 00:00:00,2024-01-18 00:00:00,Outpatient,Urgent,Private insurance,19.5,1457.1,1579.24,Exact duplicate
+E0043172,P004778,H01-D3,2025-03-11 00:00:00,2025-03-18 00:00:00,Inpatient,Routine,Private insurance,21.6,62559.43,80567.46,Exact duplicate
+E0027365,P012666,H02-D1,2024-10-20 00:00:00,2024-10-20 00:00:00,Outpatient,Routine,Self-pay,20.3,1207.1,1504.5,Exact duplicate
+E0051258,P007239,H01-D2,2025-05-29 00:00:00,2025-05-31 00:00:00,Inpatient,Urgent,Private insurance,19.7,19187.1,26068.37,Exact duplicate
+E0065142,P008015,H02-D5,2025-10-24 00:00:00,2025-10-29 00:00:00,Inpatient,Routine,Government scheme,15.0,24385.06,27242.92,Exact duplicate
+E0009558,P003743,H02-D1,2024-03-30 00:00:00,2024-04-04 00:00:00,Inpatient,Urgent,Government scheme,66.5,27568.24,32957.8,Exact duplicate
+E0013759,P011002,H03-D1,2024-05-13 00:00:00,2024-05-18 00:00:00,Inpatient,Routine,Private insurance,20.9,28788.75,36466.93,Exact duplicate
+E0002313,P007943,H01-D2,2024-01-22 00:00:00,2024-01-31 00:00:00,Inpatient,Urgent,Self-pay,64.0,86031.17,122715.5,Exact duplicate
+E0056960,P006895,H01-D4,2025-07-30 00:00:00,2025-08-03 00:00:00,Inpatient,Urgent,Private insurance,30.7,47834.0,66306.27,Exact duplicate
+E0051288,P003014,H02-D1,2025-05-30 00:00:00,2025-06-07 00:00:00,Inpatient,Urgent,Self-pay,58.3,28764.08,35452.84,Exact duplicate
+E0072270,P004105,H02-D1,2025-12-25 00:00:00,2025-12-25 00:00:00,Outpatient,High,Self-pay,38.5,1033.53,1271.68,Exact duplicate
+E0061742,P006739,H02-D5,2025-09-20 00:00:00,2025-09-20 00:00:00,Outpatient,Routine,Government scheme,76.4,755.53,964.32,Exact duplicate
+E0061886,P010084,H03-D5,2025-09-22 00:00:00,2025-09-22 00:00:00,Outpatient,Urgent,Government scheme,115.0,1006.41,1187.67,Exact duplicate
+E0065212,P005130,H02-D2,2025-10-24 00:00:00,2025-10-30 00:00:00,Inpatient,Routine,Private insurance,18.7,56934.22,67341.44,Exact duplicate
+E0049573,P010992,H03-D5,2025-05-11 00:00:00,2025-05-11 00:00:00,Outpatient,High,Government scheme,129.4,1598.86,2127.18,Exact duplicate
+E0046384,P004601,H03-D2,2025-04-10 00:00:00,2025-04-20 00:00:00,Inpatient,High,Government scheme,19.7,70654.84,78603.63,Exact duplicate
+E0018545,P008268,H01-D4,2024-07-08 00:00:00,2024-07-08 00:00:00,Outpatient,Urgent,Private insurance,35.3,1158.1,1633.7,Exact duplicate
+E0016559,P001208,H02-D3,2024-06-14 00:00:00,2024-06-18 00:00:00,Inpatient,High,Private insurance,4.4,30915.62,44931.85,Exact duplicate
+E0071327,P004018,H01-D2,2025-12-17 00:00:00,2025-12-17 00:00:00,Outpatient,High,Self-pay,58.7,2121.6,2847.49,Exact duplicate
+E0025561,P003803,H02-D2,2024-09-30 00:00:00,2024-09-30 00:00:00,Outpatient,Routine,Self-pay,64.0,1099.32,1495.2,Exact duplicate
+E0010025,P006834,H02-D1,2024-04-04 00:00:00,2024-04-04 00:00:00,Outpatient,High,Government scheme,24.4,915.74,1162.99,Exact duplicate
+E0056280,P007170,H01-D4,2025-07-22 00:00:00,2025-08-01 00:00:00,Inpatient,Urgent,Self-pay,48.6,213893.69,237762.33,Exact duplicate
+E0006929,P008237,H02-D1,2024-03-04 00:00:00,2024-03-12 00:00:00,Inpatient,Routine,Private insurance,58.0,72097.13,85127.14,Exact duplicate
+E0060343,P008382,H02-D2,2025-09-06 00:00:00,2025-09-06 00:00:00,Outpatient,Urgent,Private insurance,30.3,1589.42,2117.39,Exact duplicate
+E0012533,P008576,H01-D3,2024-04-30 00:00:00,2024-05-03 00:00:00,Inpatient,Routine,Government scheme,25.5,20882.97,22505.76,Exact duplicate
+E0039870,P006058,H03-D2,2025-02-10 00:00:00,2025-02-15 00:00:00,Inpatient,Routine,Self-pay,31.8,29185.54,42127.72,Exact duplicate
+E0058926,P002455,H02-D1,2025-08-22 00:00:00,2025-08-22 00:00:00,Outpatient,Urgent,Self-pay,10.0,1590.48,2290.71,Exact duplicate
+E0065038,P012562,H03-D5,2025-10-23 00:00:00,2025-10-25 00:00:00,Inpatient,Urgent,Self-pay,73.2,8637.64,12001.69,Exact duplicate
+E0063375,P012574,H02-D2,2025-10-07 00:00:00,2025-10-10 00:00:00,Inpatient,Urgent,Government scheme,50.3,33595.28,38849.28,Exact duplicate
+E0007364,P009690,H01-D4,2024-03-08 00:00:00,2024-03-08 00:00:00,Outpatient,Routine,Government scheme,83.0,883.6,1071.4,Exact duplicate
+E0051316,P000567,H03-D4,2025-05-30 00:00:00,2025-06-05 00:00:00,Inpatient,Routine,Self-pay,24.2,45038.85,58483.03,Exact duplicate
+E0051189,P011617,H02-D5,2025-05-29 00:00:00,2025-05-29 00:00:00,Outpatient,Urgent,Self-pay,23.4,1298.91,1789.81,Exact duplicate
+E0038071,P006863,H03-D5,2025-01-26 00:00:00,2025-01-29 00:00:00,Inpatient,Urgent,Self-pay,154.5,22664.14,32772.4,Exact duplicate
+E0026027,P005072,H02-D5,2024-10-05 00:00:00,2024-10-06 00:00:00,Inpatient,Urgent,Self-pay,25.2,5454.08,6119.69,Exact duplicate
+E0048997,P004564,H01-D1,2025-05-05 00:00:00,2025-05-06 00:00:00,Inpatient,Urgent,Private insurance,55.8,13334.5,15453.73,Exact duplicate
+E0050034,P012197,H02-D5,2025-05-16 00:00:00,2025-05-16 00:00:00,Outpatient,High,Self-pay,22.3,451.67,531.59,Exact duplicate
+E0025169,P005417,H01-D1,2024-09-26 00:00:00,2024-09-26 00:00:00,Outpatient,Urgent,Private insurance,32.6,955.88,1231.15,Exact duplicate
+E0040042,P010434,H03-D5,2025-02-12 00:00:00,2025-02-12 00:00:00,Outpatient,Urgent,Private insurance,157.1,780.84,967.38,Exact duplicate
+E0031241,P002847,H02-D5,2024-11-25 00:00:00,2024-11-29 00:00:00,Inpatient,High,Government scheme,28.4,12716.06,16146.54,Exact duplicate
+E0063778,P012481,H02-D3,2025-10-10 00:00:00,2025-10-10 00:00:00,Outpatient,Urgent,Private insurance,125.5,1190.29,1261.99,Exact duplicate
+E0063904,P008494,H02-D4,2025-10-12 00:00:00,2025-10-16 00:00:00,Inpatient,Urgent,Private insurance,29.2,36553.98,40334.16,Exact duplicate
+E0049342,P006229,H03-D4,2025-05-09 00:00:00,2025-05-09 00:00:00,Outpatient,Urgent,Private insurance,46.4,1210.7,1744.22,Exact duplicate
+E0027229,P012255,H03-D2,2024-10-18 00:00:00,2024-10-20 00:00:00,Inpatient,Routine,Government scheme,16.3,20130.44,29097.2,Exact duplicate
+E0009242,P011192,H03-D5,2024-03-27 00:00:00,2024-03-27 00:00:00,Outpatient,Routine,Self-pay,68.6,988.0,1149.53,Exact duplicate
+E0010201,P009603,H01-D2,2024-04-06 00:00:00,2024-04-06 00:00:00,Outpatient,Routine,Self-pay,29.7,1829.67,1996.63,Exact duplicate
+E0050237,P007658,H01-D5,2025-05-19 00:00:00,2025-05-21 00:00:00,Inpatient,Routine,Self-pay,92.2,8504.14,9726.51,Exact duplicate
+E0063330,P001095,H02-D3,2025-10-06 00:00:00,2025-10-06 00:00:00,Outpatient,Routine,Self-pay,50.4,1582.57,1957.31,Exact duplicate
+E0046908,P012451,H02-D2,2025-04-15 00:00:00,2025-04-18 00:00:00,Inpatient,Urgent,Government scheme,56.6,21590.73,23746.63,Exact duplicate
+E0040684,P000865,H01-D5,2025-02-17 00:00:00,2025-02-17 00:00:00,Outpatient,Urgent,Private insurance,132.9,1325.4,1722.53,Exact duplicate
+E0008607,P010053,H01-D3,2024-03-21 00:00:00,2024-03-24 00:00:00,Inpatient,Urgent,Private insurance,7.6,64495.95,68061.97,Exact duplicate
+E0023080,P010980,H01-D2,2024-09-02 00:00:00,2024-09-07 00:00:00,Inpatient,Urgent,Self-pay,45.1,23651.61,27856.65,Exact duplicate
+E0010374,P012072,H01-D5,2024-04-08 00:00:00,2024-04-10 00:00:00,Inpatient,Routine,Private insurance,78.2,16616.37,23239.48,Exact duplicate
+E0060847,P001404,H01-D3,2025-09-12 00:00:00,2025-09-12 00:00:00,Outpatient,Routine,Private insurance,70.0,1410.76,1490.17,Exact duplicate
+E0019594,P001846,H03-D3,2024-07-21 00:00:00,2024-07-26 00:00:00,Inpatient,Urgent,Self-pay,75.2,37054.77,48522.53,Exact duplicate
+E0017986,P003390,H02-D2,2024-07-01 00:00:00,2024-07-05 00:00:00,Inpatient,Urgent,Government scheme,101.0,21925.82,26169.12,Exact duplicate
+E0019424,P008894,H03-D2,2024-07-19 00:00:00,2024-07-19 00:00:00,Outpatient,Urgent,Government scheme,62.0,2258.6,2873.14,Exact duplicate
+E0008069,P008079,H03-D5,2024-03-15 00:00:00,2024-03-19 00:00:00,Inpatient,High,Government scheme,40.5,31221.34,40017.57,Exact duplicate
+E0064664,P006771,H01-D4,2025-10-19 00:00:00,2025-10-20 00:00:00,Inpatient,Routine,Self-pay,92.7,11316.08,13488.81,Exact duplicate
+E0038731,P009271,H03-D2,2025-01-31 00:00:00,2025-01-31 00:00:00,Outpatient,Urgent,Self-pay,25.6,2024.66,2337.1,Exact duplicate
+E0031976,P004223,H03-D3,2024-12-03 00:00:00,2024-12-14 00:00:00,Inpatient,Routine,Government scheme,37.8,112887.81,137426.75,Exact duplicate
+E0057833,P002885,H03-D5,2025-08-09 00:00:00,2025-08-09 00:00:00,Outpatient,Urgent,Government scheme,39.5,1202.21,1744.33,Exact duplicate
+E0024437,P009327,H01-D3,2024-09-17 00:00:00,2024-09-21 00:00:00,Inpatient,Urgent,Government scheme,131.5,30832.74,36149.14,Exact duplicate
+E0066186,P001909,H01-D1,2025-11-03 00:00:00,2025-11-03 00:00:00,Outpatient,Urgent,Private insurance,9.2,974.31,1410.14,Exact duplicate
+E0007144,P005408,H01-D1,2024-03-06 00:00:00,2024-03-11 00:00:00,Inpatient,Routine,Private insurance,92.7,16928.5,23452.43,Exact duplicate
+E0059545,P006091,H02-D3,2025-08-28 00:00:00,2025-09-03 00:00:00,Inpatient,Urgent,Government scheme,12.3,42871.05,47651.6,Exact duplicate
+E0012011,P001993,H03-D2,2024-04-24 00:00:00,2024-04-24 00:00:00,Outpatient,Urgent,Private insurance,39.8,2068.15,2232.26,Exact duplicate
+E0047584,P007762,H02-D4,2025-04-22 00:00:00,2025-05-01 00:00:00,Inpatient,Routine,Self-pay,73.7,96487.26,127873.63,Exact duplicate
+E0022476,P005438,H02-D1,2024-08-25 00:00:00,2024-08-25 00:00:00,Outpatient,Urgent,Government scheme,27.1,1256.66,1656.22,Exact duplicate
+E0063097,P003493,H02-D2,2025-10-04 00:00:00,2025-10-10 00:00:00,Inpatient,Routine,Government scheme,52.9,41350.92,45987.92,Exact duplicate
+E0050843,P012252,H01-D1,2025-05-25 00:00:00,2025-06-03 00:00:00,Inpatient,Urgent,Self-pay,24.5,57974.33,71750.16,Exact duplicate
+E0021648,P006936,H02-D4,2024-08-16 00:00:00,2024-08-16 00:00:00,Outpatient,High,Private insurance,95.5,1278.81,1462.82,Exact duplicate
+E0033848,P000863,H02-D2,2024-12-20 00:00:00,2024-12-22 00:00:00,Inpatient,Routine,Private insurance,14.3,12084.01,13657.06,Exact duplicate
+E0043495,P003373,H01-D5,2025-03-14 00:00:00,2025-03-20 00:00:00,Inpatient,Routine,Private insurance,32.6,28015.38,30430.13,Exact duplicate
+E0013334,P003288,H03-D2,2024-05-08 00:00:00,2024-05-12 00:00:00,Inpatient,Routine,Private insurance,39.7,49054.21,64845.07,Exact duplicate
+E0039735,P002285,H02-D2,2025-02-10 00:00:00,2025-02-15 00:00:00,Inpatient,High,Government scheme,22.2,38104.48,42304.74,Exact duplicate
+E0025107,P000129,H02-D2,2024-09-25 00:00:00,2024-10-03 00:00:00,Inpatient,High,Private insurance,56.3,55254.31,71795.22,Exact duplicate
+E0048316,P011844,H02-D1,2025-04-29 00:00:00,2025-05-03 00:00:00,Inpatient,Routine,Private insurance,43.5,17550.0,24108.38,Exact duplicate
+E0019618,P003685,H02-D5,2024-07-22 00:00:00,2024-07-22 00:00:00,Outpatient,Urgent,Private insurance,45.8,827.89,1086.76,Exact duplicate
+E0058629,P009798,H01-D2,2025-08-18 00:00:00,2025-08-18 00:00:00,Outpatient,Routine,Self-pay,45.6,911.51,1136.2,Exact duplicate
+E0067196,P012894,H03-D1,2025-11-11 00:00:00,2025-11-11 00:00:00,Outpatient,High,Self-pay,12.1,912.47,1084.77,Exact duplicate
+E0018183,P002711,H03-D5,2024-07-03 00:00:00,2024-07-03 00:00:00,Outpatient,Urgent,Government scheme,8.9,1053.88,1368.89,Exact duplicate
+E0024982,P003172,H02-D2,2024-09-24 00:00:00,2024-09-28 00:00:00,Inpatient,Routine,Private insurance,8.1,29394.74,42038.63,Exact duplicate
+E0067854,P003842,H01-D4,2025-11-17 00:00:00,2025-11-21 00:00:00,Inpatient,Urgent,Self-pay,52.2,29221.45,39277.35,Exact duplicate
+E0012750,P004639,H02-D4,2024-05-02 00:00:00,2024-05-02 00:00:00,Outpatient,Urgent,Self-pay,44.5,2314.93,2806.65,Exact duplicate
+E0055916,P008932,H01-D2,2025-07-19 00:00:00,2025-07-22 00:00:00,Inpatient,Urgent,Private insurance,30.1,49115.99,55137.16,Exact duplicate
+E0064851,P006087,H02-D3,2025-10-21 00:00:00,2025-10-26 00:00:00,Inpatient,Urgent,Government scheme,18.6,44663.07,57448.49,Exact duplicate
+E0015843,P005173,H01-D1,2024-06-05 00:00:00,2024-06-05 00:00:00,Outpatient,High,Self-pay,79.4,904.72,1145.93,Exact duplicate
+E0055749,P000057,H02-D4,2025-07-17 00:00:00,2025-07-17 00:00:00,Outpatient,Routine,Government scheme,61.9,1708.09,1800.86,Exact duplicate
+E0032092,P005750,H02-D4,2024-12-04 00:00:00,2024-12-04 00:00:00,Outpatient,Urgent,Private insurance,67.5,2011.44,2296.95,Exact duplicate
+E0014831,P011510,H02-D5,2024-05-25 00:00:00,2024-05-26 00:00:00,Inpatient,Urgent,Self-pay,50.2,9946.79,11590.32,Exact duplicate
+E0018182,P011628,H03-D1,2024-07-03 00:00:00,2024-07-03 00:00:00,Outpatient,Routine,Self-pay,68.1,962.8,1357.0,Exact duplicate
+E0018735,P003216,H01-D5,2024-07-11 00:00:00,2024-07-12 00:00:00,Inpatient,Routine,Private insurance,136.5,9137.57,13040.55,Exact duplicate
+E0041949,P012408,H01-D4,2025-03-01 00:00:00,2025-03-09 00:00:00,Inpatient,Routine,Private insurance,122.8,62341.43,81299.53,Exact duplicate
+E0040812,P000650,H01-D3,2025-02-18 00:00:00,2025-02-24 00:00:00,Inpatient,Routine,Private insurance,24.8,27994.57,29915.78,Exact duplicate
+E0041634,P007430,H01-D1,2025-02-26 00:00:00,2025-02-26 00:00:00,Outpatient,Routine,Private insurance,56.1,1129.6,1473.5,Exact duplicate
+E0049104,P005644,H01-D5,2025-05-06 00:00:00,2025-05-07 00:00:00,Inpatient,Routine,Private insurance,118.0,10849.32,15048.88,Exact duplicate
+E0066885,P003311,H02-D1,2025-11-09 00:00:00,2025-11-15 00:00:00,Inpatient,Urgent,Government scheme,8.7,35298.47,50168.94,Exact duplicate
+E0053510,P007649,H02-D2,2025-06-23 00:00:00,2025-06-23 00:00:00,Outpatient,High,Private insurance,4.1,2406.74,3470.74,Exact duplicate
+E0041163,P001340,H01-D1,2025-02-21 00:00:00,2025-02-21 00:00:00,Outpatient,Routine,Government scheme,45.9,858.51,1082.88,Exact duplicate
+E0002170,P011791,H02-D1,2024-01-20 00:00:00,2024-01-20 00:00:00,Outpatient,Routine,Self-pay,28.4,926.31,990.33,Exact duplicate
+E0020000,P010055,H01-D5,2024-07-26 00:00:00,2024-07-26 00:00:00,Outpatient,Urgent,Self-pay,79.1,760.77,843.38,Exact duplicate
+E0039020,P004690,H01-D5,2025-02-03 00:00:00,2025-02-04 00:00:00,Inpatient,Urgent,Private insurance,50.7,6240.09,7287.6,Exact duplicate
+E0030362,P011034,H03-D3,2024-11-17 00:00:00,2024-11-17 00:00:00,Outpatient,Routine,Government scheme,43.7,1448.91,1700.89,Exact duplicate
+E0005884,P005035,H02-D1,2024-02-23 00:00:00,2024-02-23 00:00:00,Outpatient,Routine,Self-pay,25.0,1604.19,2154.64,Exact duplicate
+E0022164,P006493,H02-D3,2024-08-21 00:00:00,2024-08-21 00:00:00,Outpatient,Routine,Government scheme,85.8,1000.25,1312.18,Exact duplicate
+E0047026,P008929,H01-D5,2025-04-16 00:00:00,2025-04-16 00:00:00,Outpatient,Urgent,Self-pay,109.8,1051.82,1549.95,Exact duplicate
+E0069629,P009336,H01-D4,2025-12-02 00:00:00,2025-12-08 00:00:00,Inpatient,Urgent,Self-pay,162.3,47942.04,58404.75,Exact duplicate
+E0020855,P010959,H01-D3,2024-08-06 00:00:00,2024-08-14 00:00:00,Inpatient,Routine,Government scheme,27.4,141202.85,157416.92,Exact duplicate
+E0045347,P000373,H01-D2,2025-03-31 00:00:00,2025-03-31 00:00:00,Outpatient,Routine,Self-pay,46.5,1978.31,2507.68,Exact duplicate
+E0023033,P004832,H01-D3,2024-09-01 00:00:00,2024-09-03 00:00:00,Inpatient,Routine,Self-pay,19.6,11182.38,14839.67,Exact duplicate
+E0028918,P008222,H01-D1,2024-11-04 00:00:00,2024-11-04 00:00:00,Outpatient,Routine,Government scheme,38.3,1174.36,1615.55,Exact duplicate
+E0017458,P012327,H03-D5,2024-06-25 00:00:00,2024-06-28 00:00:00,Inpatient,Routine,Private insurance,99.1,10579.13,15454.04,Exact duplicate
+E0026767,P007817,H03-D1,2024-10-13 00:00:00,2024-10-29 00:00:00,Inpatient,Routine,Self-pay,78.1,144658.72,196145.85,Exact duplicate
+E0052408,P008439,H02-D1,2025-06-10 00:00:00,2025-06-12 00:00:00,Inpatient,Routine,Private insurance,83.1,9218.42,9695.78,Exact duplicate
+E0061757,P003820,H02-D2,2025-09-20 00:00:00,2025-09-20 00:00:00,Outpatient,Routine,Private insurance,25.3,987.75,1424.26,Exact duplicate
+E0055134,P007921,H01-D1,2025-07-10 00:00:00,2025-07-10 00:00:00,Outpatient,Urgent,Private insurance,40.8,864.96,1053.83,Exact duplicate
+E0046402,P000772,H03-D5,2025-04-10 00:00:00,2025-04-10 00:00:00,Outpatient,Routine,Private insurance,61.2,1249.13,1698.31,Exact duplicate
+E0038339,P011311,H02-D3,2025-01-28 00:00:00,2025-01-31 00:00:00,Inpatient,Routine,Government scheme,38.8,19848.64,25655.62,Exact duplicate
+E0057770,P011794,H03-D5,2025-08-08 00:00:00,2025-08-10 00:00:00,Inpatient,Urgent,Private insurance,124.6,15577.67,18462.31,Exact duplicate
+E0018458,P010678,H03-D5,2024-07-07 00:00:00,2024-07-09 00:00:00,Inpatient,Urgent,Government scheme,7.4,16659.42,18397.63,Exact duplicate
+E0002640,P002414,H02-D1,2024-01-24 00:00:00,2024-01-28 00:00:00,Inpatient,Routine,Government scheme,27.5,23123.88,28470.98,Exact duplicate
+E0069645,P005188,H02-D5,2025-12-02 00:00:00,2025-12-05 00:00:00,Inpatient,Urgent,Private insurance,41.2,12229.66,12847.62,Exact duplicate
+E0047203,P005439,H01-D4,2025-04-18 00:00:00,2025-04-29 00:00:00,Inpatient,Urgent,Private insurance,30.8,69871.29,102768.48,Exact duplicate
+E0007105,P001254,H02-D5,2024-03-06 00:00:00,2024-03-10 00:00:00,Inpatient,Urgent,Private insurance,71.4,22320.65,25496.34,Exact duplicate
+E0000575,P010646,H03-D5,2024-01-06 00:00:00,2024-01-10 00:00:00,Inpatient,Urgent,Private insurance,57.8,20659.51,30351.82,Exact duplicate
+E0000887,P006981,H03-D5,2024-01-09 00:00:00,2024-01-10 00:00:00,Inpatient,Urgent,Private insurance,60.8,4619.85,6333.9,Exact duplicate
+E0031266,P011842,H03-D5,2024-11-26 00:00:00,2024-11-29 00:00:00,Inpatient,Urgent,Self-pay,11.4,21086.31,26787.91,Exact duplicate
+E0030428,P007424,H03-D4,2024-11-18 00:00:00,2024-11-18 00:00:00,Outpatient,Routine,Self-pay,29.0,1478.19,2061.17,Exact duplicate
+E0013451,P012633,H03-D5,2024-05-10 00:00:00,2024-05-12 00:00:00,Inpatient,Urgent,Government scheme,160.0,15867.4,16742.49,Exact duplicate
+E0014508,P006830,H03-D5,2024-05-21 00:00:00,2024-05-22 00:00:00,Inpatient,Urgent,Private insurance,13.1,9744.61,10982.94,Exact duplicate
+E0020038,P008530,H03-D2,2024-07-26 00:00:00,2024-07-26 00:00:00,Outpatient,Urgent,Self-pay,63.0,1865.02,2132.71,Exact duplicate
+E0045721,P007208,H02-D5,2025-04-03 00:00:00,2025-04-04 00:00:00,Inpatient,Urgent,Self-pay,28.3,9756.01,14061.74,Exact duplicate
+E0028057,P011576,H03-D3,2024-10-27 00:00:00,2024-11-08 00:00:00,Inpatient,Routine,Government scheme,21.4,58217.17,83842.86,Exact duplicate
+E0006776,P007872,H02-D5,2024-03-03 00:00:00,2024-03-03 00:00:00,Outpatient,High,Self-pay,64.4,850.8,1150.54,Exact duplicate
+E0065844,P008606,H01-D1,2025-10-30 00:00:00,2025-11-05 00:00:00,Inpatient,Routine,Private insurance,61.9,37587.53,54420.06,Exact duplicate
+E0010954,P005524,H01-D2,2024-04-13 00:00:00,2024-04-13 00:00:00,Outpatient,High,Government scheme,55.5,1141.23,1387.31,Exact duplicate
+E0019700,P007526,H03-D5,2024-07-22 00:00:00,2024-07-25 00:00:00,Inpatient,Urgent,Self-pay,79.2,14395.13,18963.27,Exact duplicate
+E0056812,P004453,H01-D3,2025-07-28 00:00:00,2025-07-28 00:00:00,Outpatient,Routine,Government scheme,78.9,1171.85,1655.72,Exact duplicate
+E0045060,P006564,H02-D4,2025-03-28 00:00:00,2025-03-28 00:00:00,Outpatient,Routine,Self-pay,36.4,1219.83,1363.69,Exact duplicate
+E0055879,P004494,H02-D2,2025-07-18 00:00:00,2025-07-18 00:00:00,Outpatient,Routine,Government scheme,37.4,1187.04,1563.51,Exact duplicate
+E0064293,P008609,H02-D5,2025-10-16 00:00:00,2025-10-16 00:00:00,Outpatient,Urgent,Private insurance,24.9,840.76,908.53,Exact duplicate
+E0050647,P011033,H01-D5,2025-05-23 00:00:00,2025-05-23 00:00:00,Outpatient,Urgent,Private insurance,54.3,817.06,1205.84,Exact duplicate
+E0070867,P010629,H03-D2,2025-12-13 00:00:00,2025-12-17 00:00:00,Inpatient,High,Private insurance,32.8,39050.34,54674.87,Exact duplicate
+E0016254,P011701,H03-D3,2024-06-10 00:00:00,2024-06-10 00:00:00,Outpatient,Urgent,Government scheme,52.6,1881.77,2778.59,Exact duplicate
+E0032169,P000523,H02-D4,2024-12-05 00:00:00,2024-12-05 00:00:00,Outpatient,Urgent,Government scheme,30.4,2155.34,2427.36,Exact duplicate
+E0072508,P012391,H01-D5,2025-12-28 00:00:00,2025-12-28 00:00:00,Outpatient,Routine,Private insurance,27.1,741.26,883.32,Exact duplicate
+E0057889,P003420,H02-D5,2025-08-10 00:00:00,2025-08-16 00:00:00,Inpatient,Routine,Private insurance,62.6,27571.57,36806.18,Exact duplicate
+E0048551,P012758,H01-D3,2025-05-01 00:00:00,2025-05-10 00:00:00,Inpatient,Routine,Self-pay,46.7,86782.58,104459.12,Exact duplicate
+E0022880,P012483,H03-D5,2024-08-30 00:00:00,2024-09-03 00:00:00,Inpatient,Urgent,Government scheme,114.4,16180.84,21417.36,Exact duplicate
+E0031365,P005709,H01-D1,2024-11-27 00:00:00,2024-12-04 00:00:00,Inpatient,High,Government scheme,26.6,37646.2,51236.38,Exact duplicate
+E0053709,P009462,H02-D1,2025-06-25 00:00:00,2025-06-25 00:00:00,Outpatient,Routine,Self-pay,78.1,1153.43,1227.0,Exact duplicate
+E0055318,P002063,H01-D3,2025-07-12 00:00:00,2025-07-12 00:00:00,Outpatient,Routine,Self-pay,141.2,962.47,1225.52,Exact duplicate
+E0035951,P006418,H02-D1,2025-01-07 00:00:00,2025-01-07 00:00:00,Outpatient,Urgent,Government scheme,67.9,892.42,1193.17,Exact duplicate
+E0004695,P009063,H02-D2,2024-02-13 00:00:00,2024-02-14 00:00:00,Inpatient,Urgent,Private insurance,78.5,7618.59,10868.13,Exact duplicate
+E0052474,P009361,H01-D1,2025-06-11 00:00:00,2025-06-18 00:00:00,Inpatient,Routine,Self-pay,21.5,62059.14,88983.89,Exact duplicate
+E0031027,P003469,H01-D2,2024-11-23 00:00:00,2024-11-28 00:00:00,Inpatient,High,Private insurance,40.6,53360.23,62165.22,Exact duplicate
+E0019804,P007183,H02-D4,2024-07-24 00:00:00,2024-07-31 00:00:00,Inpatient,Routine,Private insurance,122.5,83461.1,94883.38,Exact duplicate
+E0022423,P002255,H01-D1,2024-08-25 00:00:00,2024-08-27 00:00:00,Inpatient,Routine,Private insurance,36.3,6208.94,8249.06,Exact duplicate
+E0036357,P010358,H01-D3,2025-01-11 00:00:00,2025-01-17 00:00:00,Inpatient,Routine,Self-pay,10.9,59775.65,67694.32,Exact duplicate
+E0036990,P011030,H01-D5,2025-01-16 00:00:00,2025-01-21 00:00:00,Inpatient,Routine,Private insurance,57.6,25950.85,32571.31,Exact duplicate
+E0011185,P012138,H01-D4,2024-04-16 00:00:00,2024-04-23 00:00:00,Inpatient,Urgent,Self-pay,22.5,69457.28,79360.5,Exact duplicate
+E0049415,P009744,H01-D5,2025-05-09 00:00:00,2025-05-09 00:00:00,Outpatient,Routine,Government scheme,99.1,1053.12,1454.2,Exact duplicate
+E0040924,P006318,H01-D5,2025-02-19 00:00:00,2025-02-19 00:00:00,Outpatient,High,Self-pay,64.5,1194.36,1415.11,Exact duplicate
+E0022781,P001320,H01-D1,2024-08-29 00:00:00,2024-08-30 00:00:00,Inpatient,Routine,Private insurance,59.0,10617.39,12142.68,Exact duplicate
+E0053774,P007656,H01-D1,2025-06-25 00:00:00,2025-06-25 00:00:00,Outpatient,Urgent,Government scheme,11.4,1203.82,1306.25,Exact duplicate
+E0038217,P008167,H02-D1,2025-01-27 00:00:00,2025-02-01 00:00:00,Inpatient,Routine,Private insurance,40.3,29233.3,32208.63,Exact duplicate
+E0006473,P000107,H03-D5,2024-02-29 00:00:00,2024-03-02 00:00:00,Inpatient,Urgent,Government scheme,87.8,6244.87,8506.85,Exact duplicate
+E0027153,P009194,H02-D1,2024-10-17 00:00:00,2024-10-17 00:00:00,Outpatient,Routine,Private insurance,12.2,1248.5,1547.06,Exact duplicate
+E0050298,P000078,H02-D5,2025-05-20 00:00:00,2025-05-20 00:00:00,Outpatient,Urgent,Self-pay,44.1,596.61,809.3,Exact duplicate
+E0058535,P010917,H03-D5,2025-08-17 00:00:00,2025-08-19 00:00:00,Inpatient,Urgent,Government scheme,52.3,12556.03,13700.82,Exact duplicate
+E0069539,P009645,H03-D5,2025-12-02 00:00:00,2025-12-08 00:00:00,Inpatient,High,Private insurance,67.6,21521.56,28395.85,Exact duplicate
+E0017622,P008771,H02-D5,2024-06-26 00:00:00,2024-06-26 00:00:00,Outpatient,High,Government scheme,39.8,563.2,736.31,Exact duplicate
+E0010641,P000882,H01-D2,2024-04-10 00:00:00,2024-04-10 00:00:00,Outpatient,Routine,Private insurance,27.0,2022.79,2923.91,Exact duplicate
+E0020155,P009605,H02-D4,2024-07-28 00:00:00,2024-07-28 00:00:00,Outpatient,Urgent,Self-pay,21.2,1315.74,1746.67,Exact duplicate
+E0053304,P003018,H03-D1,2025-06-20 00:00:00,2025-06-20 00:00:00,Outpatient,Routine,Private insurance,53.2,983.34,1295.88,Exact duplicate
+E0011783,P011283,H02-D1,2024-04-22 00:00:00,2024-04-22 00:00:00,Outpatient,Routine,Private insurance,26.8,1106.58,1427.96,Exact duplicate
+E0060147,P008922,H01-D2,2025-09-04 00:00:00,2025-09-05 00:00:00,Inpatient,Routine,Self-pay,40.7,20666.1,23395.73,Exact duplicate
+E0022272,P001528,H02-D2,2024-08-23 00:00:00,2024-08-23 00:00:00,Outpatient,Urgent,Government scheme,21.7,1254.92,1540.47,Exact duplicate
+E0034700,P011252,H03-D5,2024-12-28 00:00:00,2024-12-28 00:00:00,Outpatient,High,Private insurance,83.2,1264.51,1479.01,Exact duplicate
+E0014392,P012303,H02-D5,2024-05-20 00:00:00,2024-05-22 00:00:00,Inpatient,High,Self-pay,101.4,14366.23,20176.26,Exact duplicate
+E0060538,P005773,H01-D2,2025-09-08 00:00:00,2025-09-14 00:00:00,Inpatient,Urgent,Private insurance,58.2,50818.77,63073.41,Exact duplicate
+E0036119,P007077,H01-D2,2025-01-09 00:00:00,2025-01-09 00:00:00,Outpatient,High,Private insurance,31.0,2035.44,2282.9,Exact duplicate
+E0009229,P007198,H01-D1,2024-03-27 00:00:00,2024-03-29 00:00:00,Inpatient,Routine,Private insurance,69.3,15116.51,16248.01,Exact duplicate
+E0056257,P005574,H01-D5,2025-07-22 00:00:00,2025-07-22 00:00:00,Outpatient,Urgent,Private insurance,32.4,868.55,1219.55,Exact duplicate
+E0002766,P003686,H01-D5,2024-01-26 00:00:00,2024-01-26 00:00:00,Outpatient,Routine,Self-pay,149.8,1164.97,1313.16,Exact duplicate
+E0023984,P011434,H02-D1,2024-09-12 00:00:00,2024-09-19 00:00:00,Inpatient,Routine,Government scheme,42.4,27272.04,28642.61,Exact duplicate
+E0044148,P010462,H02-D2,2025-03-20 00:00:00,2025-03-20 00:00:00,Outpatient,Routine,Private insurance,17.1,901.2,1095.53,Exact duplicate
+E0023045,P012337,H01-D5,2024-09-01 00:00:00,2024-09-07 00:00:00,Inpatient,High,Private insurance,23.2,34808.14,41264.99,Exact duplicate
+E0062422,P001891,H02-D3,2025-09-27 00:00:00,2025-10-08 00:00:00,Inpatient,High,Self-pay,25.3,97261.45,143827.65,Exact duplicate
+E0054791,P005618,H01-D1,2025-07-06 00:00:00,2025-07-06 00:00:00,Outpatient,Routine,Private insurance,66.8,1187.11,1360.54,Exact duplicate
+E0053707,P009070,H02-D1,2025-06-25 00:00:00,2025-06-28 00:00:00,Inpatient,Urgent,Government scheme,43.1,24475.0,25937.11,Exact duplicate
+E0043930,P000412,H03-D5,2025-03-18 00:00:00,2025-03-18 00:00:00,Outpatient,Routine,Private insurance,78.8,1085.49,1374.42,Exact duplicate
+E0001562,P005781,H01-D5,2024-01-14 00:00:00,2024-01-16 00:00:00,Inpatient,Routine,Private insurance,64.0,8912.12,11352.96,Exact duplicate
+E0016414,P011578,H01-D1,2024-06-12 00:00:00,2024-06-12 00:00:00,Outpatient,Urgent,Government scheme,40.6,1272.77,1532.8,Exact duplicate
+E0053811,P003274,H02-D2,2025-06-25 00:00:00,2025-06-25 00:00:00,Outpatient,Routine,Private insurance,44.3,1150.9,1549.88,Exact duplicate
+E0043279,P010579,H02-D3,2025-03-12 00:00:00,2025-03-12 00:00:00,Outpatient,Urgent,Private insurance,30.6,1407.92,1736.54,Exact duplicate
+E0017224,P000577,H02-D4,2024-06-22 00:00:00,2024-07-09 00:00:00,Inpatient,High,Government scheme,44.3,216112.05,270594.36,Exact duplicate
+E0000007,P006550,H02-D1,2024-01-01 00:00:00,2024-01-01 00:00:00,Outpatient,Routine,Private insurance,31.2,577.8,751.34,Exact duplicate
+E0044514,P003871,H03-D5,2025-03-23 00:00:00,2025-03-23 00:00:00,Outpatient,Routine,Private insurance,32.3,616.4,875.07,Exact duplicate
+E0023094,P011466,H03-D4,2024-09-02 00:00:00,2024-09-02 00:00:00,Outpatient,Routine,Private insurance,63.4,1372.2,1719.11,Exact duplicate
+E0010245,P012877,H02-D2,2024-04-06 00:00:00,2024-04-14 00:00:00,Inpatient,Urgent,Private insurance,8.1,53528.23,61550.56,Exact duplicate
+E0003270,P009848,H01-D2,2024-01-30 00:00:00,2024-02-11 00:00:00,Inpatient,High,Private insurance,15.8,127952.28,172240.9,Exact duplicate
+E0002334,P005053,H02-D1,2024-01-22 00:00:00,2024-01-25 00:00:00,Inpatient,Routine,Self-pay,65.2,25630.5,31097.8,Exact duplicate
+E0022286,P003782,H02-D1,2024-08-23 00:00:00,2024-08-23 00:00:00,Outpatient,Urgent,Self-pay,48.8,1489.95,1822.47,Exact duplicate
+E0044098,P012269,H01-D1,2025-03-19 00:00:00,2025-03-19 00:00:00,Outpatient,High,Private insurance,33.0,959.96,1203.15,Exact duplicate
+E0031487,P007988,H03-D2,2024-11-28 00:00:00,2024-12-06 00:00:00,Inpatient,High,Government scheme,10.0,47892.16,53865.67,Exact duplicate
+E0071380,P008713,H02-D3,2025-12-17 00:00:00,2025-12-22 00:00:00,Inpatient,Routine,Self-pay,6.3,85849.69,106573.46,Exact duplicate
+E0037937,P000992,H01-D3,2025-01-24 00:00:00,2025-02-03 00:00:00,Inpatient,Routine,Government scheme,,71871.05,77360.26,Exact duplicate
+E0044872,P007285,H02-D2,2025-03-27 00:00:00,2025-03-27 00:00:00,Outpatient,Routine,Private insurance,21.2,1771.11,2603.58,Exact duplicate
+E0026932,P003797,H02-D3,2024-10-15 00:00:00,2024-10-15 00:00:00,Outpatient,Routine,Government scheme,17.6,1067.87,1190.36,Exact duplicate
+E0053742,P000839,H02-D5,2025-06-25 00:00:00,2025-06-27 00:00:00,Inpatient,Routine,Government scheme,60.0,12142.05,14512.73,Exact duplicate
+E0023672,P000508,H01-D5,2024-09-09 00:00:00,2024-09-10 00:00:00,Inpatient,Routine,Self-pay,94.6,6072.01,7454.93,Exact duplicate
+E0053036,P012656,H01-D4,2025-06-17 00:00:00,2025-06-25 00:00:00,Inpatient,Routine,Government scheme,34.7,77079.86,107956.61,Exact duplicate
+E0012718,P000398,H02-D3,2024-05-02 00:00:00,2024-05-04 00:00:00,Inpatient,Routine,Private insurance,21.2,24462.89,32942.62,Exact duplicate
+E0064672,P004637,H02-D2,2025-10-19 00:00:00,2025-10-19 00:00:00,Outpatient,Routine,Government scheme,53.3,1439.99,1648.71,Exact duplicate
+E0042234,P005547,H02-D2,2025-03-03 00:00:00,2025-03-08 00:00:00,Inpatient,Urgent,Self-pay,37.9,38643.03,49325.32,Exact duplicate
+E0019845,P006640,H03-D2,2024-07-24 00:00:00,2024-07-24 00:00:00,Outpatient,Routine,Government scheme,39.4,1656.72,2288.84,Exact duplicate
+E0064709,P004457,H02-D4,2025-10-20 00:00:00,2025-10-20 00:00:00,Outpatient,High,Self-pay,24.9,1559.16,2211.36,Exact duplicate
+E0026324,P000942,H01-D2,2024-10-08 00:00:00,2024-10-08 00:00:00,Outpatient,Urgent,Government scheme,44.2,1404.68,1947.07,Exact duplicate
+E0022417,P012068,H01-D1,2024-08-25 00:00:00,2024-08-29 00:00:00,Inpatient,High,Government scheme,58.9,15165.07,19789.98,Exact duplicate
+E0001593,P000912,H02-D1,2024-01-15 00:00:00,2024-01-19 00:00:00,Inpatient,Routine,Private insurance,17.8,22747.06,32754.59,Exact duplicate
+E0022686,P012615,H01-D3,2024-08-28 00:00:00,2024-09-06 00:00:00,Inpatient,Routine,Government scheme,109.0,69352.45,98851.69,Exact duplicate
+E0042689,P003588,H01-D1,2025-03-07 00:00:00,2025-03-07 00:00:00,Outpatient,Routine,Self-pay,17.0,1455.83,1895.76,Exact duplicate
+E0012107,P011408,H02-D4,2024-04-25 00:00:00,2024-05-01 00:00:00,Inpatient,Routine,Private insurance,31.8,47843.45,65230.41,Exact duplicate
+E0054972,P009032,H01-D1,2025-07-08 00:00:00,2025-07-08 00:00:00,Outpatient,Urgent,Government scheme,74.4,1183.58,1533.68,Exact duplicate
+E0054670,P007972,H01-D3,2025-07-05 00:00:00,2025-07-10 00:00:00,Inpatient,Routine,Self-pay,66.7,30153.68,35159.0,Exact duplicate
+E0030537,P010125,H01-D1,2024-11-19 00:00:00,2024-11-22 00:00:00,Inpatient,Routine,Government scheme,65.5,18531.12,25920.62,Exact duplicate
+E0034118,P001891,H01-D2,2024-12-23 00:00:00,2024-12-29 00:00:00,Inpatient,Routine,Government scheme,53.2,65006.97,94423.81,Exact duplicate
+E0005163,P002966,H02-D1,2024-02-17 00:00:00,2024-02-20 00:00:00,Inpatient,Routine,Government scheme,76.9,11273.06,15819.86,Exact duplicate
+E0052800,P010693,H02-D5,2025-06-14 00:00:00,2025-06-17 00:00:00,Inpatient,Urgent,Private insurance,64.6,14869.59,21107.42,Exact duplicate
+E0059257,P007505,H02-D1,2025-08-25 00:00:00,2025-08-26 00:00:00,Inpatient,Routine,Private insurance,25.0,4818.66,7109.63,Exact duplicate
+E0040783,P003774,H01-D2,2025-02-18 00:00:00,2025-02-24 00:00:00,Inpatient,Urgent,Private insurance,83.2,60256.52,65883.01,Exact duplicate
+E0056471,P007532,H03-D1,2025-07-24 00:00:00,2025-07-28 00:00:00,Inpatient,Urgent,Government scheme,104.4,19716.7,25292.36,Exact duplicate
+E0032700,P012588,H02-D5,2024-12-10 00:00:00,2024-12-11 00:00:00,Inpatient,Urgent,Government scheme,36.4,5667.75,6283.93,Exact duplicate
+E0059751,P004748,H03-D5,2025-08-31 00:00:00,2025-08-31 00:00:00,Outpatient,Routine,Self-pay,34.3,543.55,768.72,Exact duplicate
+E0033580,P005466,H01-D1,2024-12-18 00:00:00,2024-12-21 00:00:00,Inpatient,Routine,Government scheme,50.4,23745.34,34672.76,Exact duplicate
+E0005940,P001546,H03-D5,2024-02-24 00:00:00,2024-02-24 00:00:00,Outpatient,Urgent,Government scheme,10.1,789.27,1062.32,Exact duplicate
+E0043830,P012364,H01-D4,2025-03-17 00:00:00,2025-03-17 00:00:00,Outpatient,Routine,Government scheme,49.4,1765.14,1969.17,Exact duplicate
+E0004139,P012276,H02-D3,2024-02-07 00:00:00,2024-02-10 00:00:00,Inpatient,Routine,Private insurance,10.4,24052.33,25410.16,Exact duplicate
+E0064728,P004108,H01-D2,2025-10-20 00:00:00,2025-10-26 00:00:00,Inpatient,Routine,Private insurance,65.0,36640.36,44482.77,Exact duplicate
+E0036349,P007869,H03-D3,2025-01-11 00:00:00,2025-01-13 00:00:00,Inpatient,Routine,Self-pay,53.2,14892.99,16540.31,Exact duplicate
+E0010779,P008389,H01-D3,2024-04-11 00:00:00,2024-04-11 00:00:00,Outpatient,Routine,Government scheme,45.1,1667.01,2285.07,Exact duplicate
+E0045043,P002400,H01-D2,2025-03-28 00:00:00,2025-03-28 00:00:00,Outpatient,Routine,Private insurance,42.9,1689.47,2256.03,Exact duplicate
+E0066447,P006498,H01-D3,2025-11-05 00:00:00,2025-11-06 00:00:00,Inpatient,Urgent,Government scheme,-5.0,8062.71,8635.72,Exact duplicate
+E0071190,P006338,H01-D3,2025-12-16 00:00:00,2025-12-16 00:00:00,Outpatient,Routine,Self-pay,64.4,917.25,1035.45,Exact duplicate
+E0046645,P010769,H02-D5,2025-04-12 00:00:00,2025-04-12 00:00:00,Outpatient,Routine,Government scheme,12.0,1341.92,1778.84,Exact duplicate
+E0041661,P000222,H02-D5,2025-02-26 00:00:00,2025-02-28 00:00:00,Inpatient,Routine,Private insurance,169.7,7973.0,8882.26,Exact duplicate
+E0043479,P000651,H01-D3,2025-03-14 00:00:00,2025-03-14 00:00:00,Outpatient,Routine,Private insurance,81.4,1043.52,1271.21,Exact duplicate
+E0045425,P003622,H02-D3,2025-04-01 00:00:00,2025-04-01 00:00:00,Outpatient,Routine,Government scheme,10.2,1364.95,1496.66,Exact duplicate
+E0057178,P010943,H01-D5,2025-08-01 00:00:00,2025-08-01 00:00:00,Outpatient,Urgent,Private insurance,12.8,989.9,1300.45,Exact duplicate
+E0020010,P010189,H02-D1,2024-07-26 00:00:00,2024-07-26 00:00:00,Outpatient,Routine,Government scheme,38.7,880.22,1070.75,Exact duplicate
+E0046530,P002939,H01-D2,2025-04-11 00:00:00,2025-04-19 00:00:00,Inpatient,Urgent,Private insurance,45.5,91087.2,97602.09,Exact duplicate
+E0055320,P007340,H03-D2,2025-07-12 00:00:00,2025-07-12 00:00:00,Outpatient,Routine,Private insurance,20.4,1192.99,1472.54,Exact duplicate
+E0072556,P000339,H01-D5,2025-12-29 00:00:00,2025-12-29 00:00:00,Outpatient,Urgent,Self-pay,90.5,605.15,796.51,Exact duplicate
+E0016514,P012302,H01-D5,2024-06-14 00:00:00,2024-06-16 00:00:00,Inpatient,Routine,Self-pay,88.4,10683.74,12207.91,Exact duplicate
+E0022910,P003141,H01-D5,2024-08-30 00:00:00,2024-09-02 00:00:00,Inpatient,Urgent,Government scheme,117.8,13506.39,18108.13,Exact duplicate
+E0059666,P010048,H01-D2,2025-08-30 00:00:00,2025-08-30 00:00:00,Outpatient,Routine,Self-pay,71.1,1155.28,1435.26,Exact duplicate
+E0020450,P001238,H03-D3,2024-07-31 00:00:00,2024-07-31 00:00:00,Outpatient,Routine,Government scheme,35.0,956.8,1148.73,Exact duplicate
+E0053267,P002399,H02-D1,2025-06-19 00:00:00,2025-06-19 00:00:00,Outpatient,Routine,Private insurance,25.8,583.15,663.27,Exact duplicate
+E0017826,P011701,H02-D3,2024-06-29 00:00:00,2024-06-29 00:00:00,Outpatient,Urgent,Government scheme,42.2,1229.41,1680.63,Exact duplicate
+E0032027,P003742,H01-D5,2024-12-03 00:00:00,2024-12-03 00:00:00,Outpatient,Routine,Private insurance,31.6,1234.72,1728.74,Exact duplicate
+E0005691,P012177,H02-D2,2024-02-21 00:00:00,2024-03-02 00:00:00,Inpatient,Routine,Self-pay,41.8,67240.06,99492.45,Exact duplicate
+E0012164,P010492,H01-D5,2024-04-26 00:00:00,2024-04-26 00:00:00,Outpatient,Urgent,Government scheme,97.1,771.48,1056.58,Exact duplicate
+E0064509,P003530,H03-D5,2025-10-18 00:00:00,2025-10-18 00:00:00,Outpatient,Urgent,Private insurance,67.4,1240.46,1761.36,Exact duplicate
+E0009236,P001725,H01-D1,2024-03-27 00:00:00,2024-04-01 00:00:00,Inpatient,Routine,Government scheme,64.4,43636.58,60032.96,Exact duplicate
+E0046102,P000016,H03-D5,2025-04-07 00:00:00,2025-04-07 00:00:00,Outpatient,Urgent,Private insurance,60.5,518.72,704.14,Exact duplicate
+E0052548,P000974,H02-D3,2025-06-12 00:00:00,2025-06-14 00:00:00,Inpatient,Routine,Self-pay,33.1,15084.03,18929.68,Exact duplicate
+E0054557,P001400,H03-D4,2025-07-04 00:00:00,2025-07-16 00:00:00,Inpatient,Routine,Government scheme,40.8,227506.04,260607.05,Exact duplicate
+E0038621,P000981,H03-D1,2025-01-30 00:00:00,2025-02-07 00:00:00,Inpatient,Routine,Self-pay,29.5,61982.38,73733.71,Exact duplicate
+E0029272,P004016,H01-D1,2024-11-07 00:00:00,2024-11-07 00:00:00,Outpatient,Urgent,Self-pay,34.2,856.18,945.95,Exact duplicate
+E0056305,P009350,H02-D1,2025-07-23 00:00:00,2025-07-27 00:00:00,Inpatient,Urgent,Government scheme,25.7,40767.36,44410.24,Exact duplicate
+E0051152,P004465,H02-D3,2025-05-28 00:00:00,2025-05-30 00:00:00,Inpatient,Routine,Self-pay,50.9,26941.78,35265.27,Exact duplicate
+E0035451,P008462,H01-D3,2025-01-03 00:00:00,2025-01-03 00:00:00,Outpatient,High,Government scheme,19.4,1435.26,1893.71,Exact duplicate
+E0029602,P007330,H01-D1,2024-11-10 00:00:00,2024-11-13 00:00:00,Inpatient,Routine,Self-pay,31.3,15708.33,22518.99,Exact duplicate
+E0065389,P010158,H02-D3,2025-10-26 00:00:00,2025-10-28 00:00:00,Inpatient,Routine,Private insurance,39.3,11921.09,13374.47,Exact duplicate
+E0068946,P006255,H02-D5,2025-11-26 00:00:00,2025-11-27 00:00:00,Inpatient,Urgent,Government scheme,65.1,9288.15,12965.57,Exact duplicate
+E0007892,P003246,H02-D2,2024-03-14 00:00:00,2024-03-16 00:00:00,Inpatient,Routine,Self-pay,34.2,22704.07,29726.06,Exact duplicate
+E0010586,P006385,H01-D1,2024-04-10 00:00:00,2024-04-12 00:00:00,Inpatient,Urgent,Private insurance,70.6,10785.59,14013.22,Exact duplicate
+E0041620,P009705,H01-D1,2025-02-26 00:00:00,2025-02-26 00:00:00,Outpatient,Urgent,Government scheme,71.7,2149.72,3127.61,Exact duplicate
+E0066488,P006721,H01-D4,2025-11-05 00:00:00,2025-11-09 00:00:00,Inpatient,Routine,Government scheme,53.1,33931.82,43957.81,Exact duplicate
+E0052368,P000513,H02-D1,2025-06-10 00:00:00,2025-06-10 00:00:00,Outpatient,Routine,Private insurance,62.5,1426.51,1510.29,Exact duplicate
+E0008960,P011887,H02-D4,2024-03-25 00:00:00,2024-04-02 00:00:00,Inpatient,Routine,Government scheme,45.9,73336.61,106551.45,Exact duplicate
+E0001427,P011318,H01-D1,2024-01-13 00:00:00,2024-01-13 00:00:00,Outpatient,Routine,Private insurance,33.9,849.0,932.16,Exact duplicate
+E0031207,P002407,H02-D3,2024-11-25 00:00:00,2024-11-25 00:00:00,Outpatient,Routine,Self-pay,31.9,896.67,1189.27,Exact duplicate
+E0017156,P011761,H01-D3,2024-06-21 00:00:00,2024-06-23 00:00:00,Inpatient,Routine,Self-pay,26.0,20648.11,22781.25,Exact duplicate
+E0029735,P009521,H02-D1,2024-11-11 00:00:00,2024-11-18 00:00:00,Inpatient,Routine,Government scheme,45.9,59206.16,69912.94,Exact duplicate
+E0037837,P010402,H01-D1,2025-01-24 00:00:00,2025-01-24 00:00:00,Outpatient,Routine,Private insurance,46.0,777.13,893.87,Exact duplicate
+E0035114,P000926,H03-D4,2024-12-31 00:00:00,2025-01-07 00:00:00,Inpatient,Urgent,Self-pay,34.6,41598.08,53941.85,Exact duplicate
+E0012006,P009306,H01-D4,2024-04-24 00:00:00,2024-04-27 00:00:00,Inpatient,Urgent,Government scheme,23.6,25473.84,34335.59,Exact duplicate
+E0054484,P009646,H03-D1,2025-07-03 00:00:00,2025-07-03 00:00:00,Outpatient,Urgent,Private insurance,59.8,977.05,1263.94,Exact duplicate
+E0047669,P006225,H01-D1,2025-04-22 00:00:00,2025-04-22 00:00:00,Outpatient,Routine,Self-pay,19.0,1063.45,1487.57,Exact duplicate
+E0016769,P010103,H01-D3,2024-06-17 00:00:00,2024-06-17 00:00:00,Outpatient,Urgent,Private insurance,79.3,1991.2,2720.82,Exact duplicate
+E0001078,P003835,H01-D2,2024-01-10 00:00:00,2024-01-14 00:00:00,Inpatient,Routine,Private insurance,44.8,44218.75,57010.43,Exact duplicate
+E0006530,P008849,H01-D2,2024-02-29 00:00:00,2024-03-06 00:00:00,Inpatient,Urgent,Self-pay,51.0,40541.16,42656.41,Exact duplicate
+E0069896,P003680,H01-D5,2025-12-05 00:00:00,2025-12-08 00:00:00,Inpatient,Routine,Private insurance,93.2,10558.71,12601.29,Exact duplicate
+E0046901,P004745,H02-D1,2025-04-15 00:00:00,2025-04-15 00:00:00,Outpatient,Routine,Self-pay,21.8,941.22,1023.11,Exact duplicate
+E0058290,P002237,H01-D1,2025-08-14 00:00:00,2025-08-17 00:00:00,Inpatient,Routine,Private insurance,90.8,30408.74,37650.98,Exact duplicate
+E0054609,P000250,H01-D2,2025-07-04 00:00:00,2025-07-04 00:00:00,Outpatient,Urgent,Private insurance,63.4,2261.58,2884.56,Exact duplicate
+E0046537,P012210,H02-D1,2025-04-11 00:00:00,2025-04-11 00:00:00,Outpatient,High,Private insurance,25.7,672.71,938.44,Exact duplicate
+E0002761,P000483,H01-D4,2024-01-26 00:00:00,2024-01-26 00:00:00,Outpatient,Urgent,Government scheme,8.8,1528.94,1776.3,Exact duplicate
+E0066431,P012773,H02-D2,2025-11-05 00:00:00,2025-11-05 00:00:00,Outpatient,Routine,Private insurance,80.3,1713.1,2359.74,Exact duplicate
+E0045612,P001131,H01-D3,2025-04-02 00:00:00,2025-04-07 00:00:00,Inpatient,Urgent,Self-pay,38.2,34741.81,50014.62,Exact duplicate
+E0052890,P002500,H01-D3,2025-06-15 00:00:00,2025-06-15 00:00:00,Outpatient,Urgent,Self-pay,55.3,967.16,1240.54,Exact duplicate
+E0065828,P006962,H02-D1,2025-10-30 00:00:00,2025-11-10 00:00:00,Inpatient,Routine,Government scheme,103.0,48765.83,65278.23,Exact duplicate
+E0028083,P006897,H02-D3,2024-10-27 00:00:00,2024-10-27 00:00:00,Outpatient,Routine,Government scheme,18.0,1209.92,1338.04,Exact duplicate
+E0008484,P002313,H02-D2,2024-03-20 00:00:00,2024-03-24 00:00:00,Inpatient,Urgent,Self-pay,49.9,38629.63,45185.03,Exact duplicate
+E0015961,P001590,H01-D2,2024-06-06 00:00:00,2024-06-06 00:00:00,Outpatient,High,Government scheme,45.3,1275.91,1617.27,Exact duplicate
+E0072501,P004962,H01-D1,2025-12-28 00:00:00,2025-12-28 00:00:00,Outpatient,Routine, private insurance ,2.5,842.77,1034.18,Exact duplicate
+E0014480,P006532,H02-D5,2024-05-21 00:00:00,2024-05-26 00:00:00,Inpatient,High,Government scheme,49.6,23540.22,30154.34,Exact duplicate
+E0042862,P012442,H03-D5,2025-03-08 00:00:00,2025-03-11 00:00:00,Inpatient,Routine,Government scheme,68.6,11321.02,14539.74,Exact duplicate
+E0027888,P000194,H03-D1,2024-10-25 00:00:00,2024-10-25 00:00:00,Outpatient,Routine,Private insurance,31.9,862.02,1024.29,Exact duplicate
+E0015468,P011761,H01-D5,2024-06-01 00:00:00,2024-06-01 00:00:00,Outpatient,Routine,Self-pay,84.6,1000.22,1472.68,Exact duplicate
+E0009353,P002356,H01-D3,2024-03-28 00:00:00,2024-03-28 00:00:00,Outpatient,Routine,Private insurance,35.0,2154.82,2690.47,Exact duplicate
+E0058375,P012072,H01-D4,2025-08-15 00:00:00,2025-08-15 00:00:00,Outpatient,Routine,Government scheme,32.7,1657.31,1880.27,Exact duplicate
+E0045912,P003389,H02-D2,2025-04-05 00:00:00,2025-04-05 00:00:00,Outpatient,Routine,Self-pay,20.1,1030.09,1206.47,Exact duplicate
+E0042736,P002604,H01-D1,2025-03-07 00:00:00,2025-03-10 00:00:00,Inpatient,Routine,Private insurance,47.8,16843.2,19284.79,Exact duplicate
+E0066509,P006378,H02-D1,2025-11-06 00:00:00,2025-11-21 00:00:00,Inpatient,Routine,Government scheme,51.7,65615.98,94353.69,Exact duplicate
+E0009296,P002450,H01-D3,2024-03-28 00:00:00,2024-03-28 00:00:00,Outpatient,Urgent,Government scheme,16.9,1661.09,2130.66,Exact duplicate
+E0065660,P003072,H01-D1,2025-10-29 00:00:00,2025-10-29 00:00:00,Outpatient,Routine,Government scheme,45.1,492.58,719.08,Exact duplicate
+E0071385,P003461,H03-D5,2025-12-17 00:00:00,2025-12-17 00:00:00,Outpatient,Urgent,Private insurance,79.9,580.03,833.06,Exact duplicate
+E0004414,P001531,H01-D4,2024-02-10 00:00:00,2024-02-14 00:00:00,Inpatient,Routine,Self-pay,74.0,55480.79,70868.82,Exact duplicate
+E0065030,P010387,H01-D5,2025-10-23 00:00:00,2025-10-26 00:00:00,Inpatient,High,Private insurance,39.4,30411.77,41949.25,Exact duplicate
+E0014151,P011986,H01-D2,2024-05-17 00:00:00,2024-05-17 00:00:00,Outpatient,Routine,Government scheme,20.4,1611.82,2244.67,Exact duplicate
+E0041469,P006141,H01-D1,2025-02-24 00:00:00,2025-02-26 00:00:00,Inpatient,Routine,Government scheme,54.2,12302.56,15593.52,Exact duplicate
+E0017704,P009444,H01-D1,2024-06-27 00:00:00,2024-07-03 00:00:00,Inpatient,Routine,Private insurance,47.2,55776.57,79281.77,Exact duplicate
+E0032902,P006743,H02-D1,2024-12-11 00:00:00,2024-12-17 00:00:00,Inpatient,Routine,Private insurance,33.8,34556.83,44606.56,Exact duplicate
+E0042027,P004964,H01-D1,2025-03-01 00:00:00,2025-03-10 00:00:00,Inpatient,Routine,Government scheme,96.6,44900.86,60051.12,Exact duplicate
+E0022972,P011532,H02-D5,2024-08-31 00:00:00,2024-08-31 00:00:00,Outpatient,Urgent,Private insurance,33.4,555.21,602.76,Exact duplicate
+E0003388,P004888,H01-D4,2024-01-31 00:00:00,2024-01-31 00:00:00,Outpatient,Routine,Private insurance,44.0,1588.55,1849.41,Exact duplicate
+E0015767,P010606,H01-D1,2024-06-04 00:00:00,2024-06-11 00:00:00,Inpatient,Urgent,Government scheme,22.8,51946.75,58205.66,Exact duplicate
+E0022168,P009110,H03-D1,2024-08-22 00:00:00,2024-08-26 00:00:00,Inpatient,Urgent,Government scheme,45.2,36074.37,44190.18,Exact duplicate
+E0029215,P005041,H02-D1,2024-11-06 00:00:00,2024-11-06 00:00:00,Outpatient,Routine,Private insurance,16.8,1180.29,1596.82,Exact duplicate
+E0068314,P010896,H01-D1,2025-11-21 00:00:00,2025-11-28 00:00:00,Inpatient,Routine,Self-pay,35.7,38687.69,48943.52,Exact duplicate
+E0063462,P001119,H03-D2,2025-10-07 00:00:00,2025-10-09 00:00:00,Inpatient,Routine,Government scheme,55.2,17921.87,18819.91,Exact duplicate
+E0042389,P012342,H02-D1,2025-03-04 00:00:00,2025-03-04 00:00:00,Outpatient,Urgent,Government scheme,104.0,755.92,1108.45,Exact duplicate
+E0067325,P007134,H03-D3,2025-11-12 00:00:00,2025-11-12 00:00:00,Outpatient,Urgent,Self-pay,40.2,766.46,1034.36,Exact duplicate
+E0055643,P004246,H02-D1,2025-07-16 00:00:00,2025-07-20 00:00:00,Inpatient,Urgent,Private insurance,12.5,34753.45,47540.31,Exact duplicate
+E0005324,P007774,H01-D5,2024-02-18 00:00:00,2024-02-18 00:00:00,Outpatient,Routine,Private insurance,164.3,1476.38,1777.78,Exact duplicate
+E0064532,P008260,H01-D5,2025-10-18 00:00:00,2025-10-19 00:00:00,Inpatient,Urgent,Self-pay,91.2,9932.44,14024.23,Exact duplicate
+E0015450,P009298,H03-D4,2024-06-01 00:00:00,2024-06-01 00:00:00,Outpatient,Routine,Private insurance,25.9,1821.54,2423.91,Exact duplicate
+E0023668,P004868,H02-D3,2024-09-09 00:00:00,2024-09-09 00:00:00,Outpatient,Urgent,Private insurance,27.0,1236.58,1828.17,Exact duplicate
+E0011722,P000328,H02-D2,2024-04-21 00:00:00,2024-04-21 00:00:00,Outpatient,Urgent,Government scheme,57.2,1676.66,2436.85,Exact duplicate
+E0050970,P012574,H01-D1,2025-05-26 00:00:00,2025-05-26 00:00:00,Outpatient,Urgent,Private insurance,23.7,542.04,688.81,Exact duplicate
+E0045957,P001237,H01-D1,2025-04-06 00:00:00,2025-04-13 00:00:00,Inpatient,Routine,Private insurance,60.3,38789.84,47666.47,Exact duplicate
+E0054832,P002393,H02-D4,2025-07-07 00:00:00,2025-07-07 00:00:00,Outpatient,Routine,Self-pay,57.9,1081.83,1582.1,Exact duplicate
+E0054850,P006668,H03-D5,2025-07-07 00:00:00,2025-07-10 00:00:00,Inpatient,Urgent,Private insurance,46.1,24060.77,32070.68,Exact duplicate
+E0022801,P006160,H01-D5,2024-08-29 00:00:00,2024-08-29 00:00:00,Outpatient,High,Government scheme,27.8,989.02,1253.35,Exact duplicate
+E0034389,P012464,H03-D1,2024-12-25 00:00:00,2024-12-25 00:00:00,Outpatient,Urgent,Government scheme,62.1,1229.3,1652.45,Exact duplicate
+E0014142,P012882,H03-D5,2024-05-17 00:00:00,2024-05-17 00:00:00,Outpatient,Urgent,Private insurance,37.8,729.16,838.74,Exact duplicate
+E0020772,P007563,H01-D4,2024-08-05 00:00:00,2024-08-10 00:00:00,Inpatient,Routine,Private insurance,95.7,54504.09,63110.75,Exact duplicate
+E0027057,P008050,H02-D5,2024-10-16 00:00:00,2024-10-16 00:00:00,Outpatient,Urgent,Self-pay,71.8,1040.34,1322.13,Exact duplicate
+E0045401,P011600,H01-D4,2025-03-31 00:00:00,2025-04-07 00:00:00,Inpatient,Routine,Self-pay,98.8,82863.87,93509.77,Exact duplicate
+E0029385,P003264,H03-D2,2024-11-08 00:00:00,2024-11-08 00:00:00,Outpatient,Routine,Self-pay,4.7,1493.09,2028.83,Exact duplicate
+E0004982,P009324,H01-D5,2024-02-15 00:00:00,2024-02-19 00:00:00,Inpatient,Routine,Private insurance,112.1,19557.07,25975.18,Exact duplicate
+E0048026,P007254,H02-D1,2025-04-26 00:00:00,2025-04-26 00:00:00,Outpatient,Urgent,Private insurance,3.6,1259.14,1627.3,Exact duplicate
+E0042900,P011752,H01-D4,2025-03-09 00:00:00,2025-03-20 00:00:00,Inpatient,Routine,Government scheme,7.8,130020.42,176608.88,Exact duplicate
+E0022411,P006325,H03-D1,2024-08-25 00:00:00,2024-08-25 00:00:00,Outpatient,Routine,Self-pay,33.5,635.35,831.23,Exact duplicate
+E0069583,P009674,H02-D1,2025-12-02 00:00:00,2025-12-02 00:00:00,Outpatient,Routine,Self-pay,15.0,1106.94,1240.05,Exact duplicate
+E0011396,P006036,H01-D1,2024-04-18 00:00:00,2024-04-18 00:00:00,Outpatient,Routine,Government scheme,91.5,1185.41,1718.15,Exact duplicate
+E0057688,P004235,H02-D1,2025-08-07 00:00:00,2025-08-10 00:00:00,Inpatient,Routine,Private insurance,13.2,13666.5,14482.81,Exact duplicate
+E0062144,P004180,H01-D3,2025-09-24 00:00:00,2025-09-24 00:00:00,Outpatient,High,Government scheme,31.2,1257.03,1743.63,Exact duplicate
+E0059212,P002808,H02-D3,2025-08-25 00:00:00,2025-08-31 00:00:00,Inpatient,Routine,Government scheme,28.4,43115.99,50042.67,Exact duplicate
+E0045174,P010719,H01-D1,2025-03-29 00:00:00,2025-04-02 00:00:00,Inpatient,Urgent,Government scheme,44.7,23169.62,31271.76,Exact duplicate
+E0003536,P007929,H02-D1,2024-02-01 00:00:00,2024-02-06 00:00:00,Inpatient,High,Government scheme,14.8,31902.49,42796.31,Exact duplicate
+E0005650,P011449,H03-D4,2024-02-21 00:00:00,2024-02-21 00:00:00,Outpatient,High,Private insurance,25.6,1217.85,1551.06,Exact duplicate
+E0012830,P000986,H01-D1,2024-05-03 00:00:00,2024-05-03 00:00:00,Outpatient,Routine,Private insurance,15.1,756.5,949.9,Exact duplicate
+E0031172,P009239,H01-D1,2024-11-25 00:00:00,2024-11-25 00:00:00,Outpatient,Urgent,Private insurance,58.6,1295.63,1613.96,Exact duplicate
+E0008936,P005735,H01-D1,2024-03-25 00:00:00,2024-03-25 00:00:00,Outpatient,Urgent,Self-pay,22.4,1323.37,1767.55,Exact duplicate
+E0054546,P010328,H02-D2,2025-07-03 00:00:00,2025-07-07 00:00:00,Inpatient,Routine,Private insurance,19.6,45794.28,56672.54,Exact duplicate
+E0068227,P004019,H01-D1,2025-11-20 00:00:00,2025-11-20 00:00:00,Outpatient,Urgent,Self-pay,123.7,1263.0,1348.38,Exact duplicate
+E0017141,P009487,H01-D1,2024-06-21 00:00:00,2024-06-25 00:00:00,Inpatient,Urgent,Private insurance,-5.0,18941.78,21862.9,Exact duplicate
+E0068231,P003833,H02-D2,2025-11-20 00:00:00,2025-11-20 00:00:00,Outpatient,Urgent,Government scheme,31.8,1686.15,2390.62,Exact duplicate
+E0051225,P010674,H02-D2,2025-05-29 00:00:00,2025-06-04 00:00:00,Inpatient,Urgent,Self-pay,30.4,56398.93,80337.09,Exact duplicate
+E0015522,P003953,H03-D3,2024-06-01 00:00:00,2024-06-05 00:00:00,Inpatient,Routine,Private insurance,71.0,26056.57,32545.29,Exact duplicate
+E0045942,P003918,H02-D2,2025-04-05 00:00:00,2025-04-11 00:00:00,Inpatient,Routine,Private insurance,25.1,39597.48,53028.24,Exact duplicate
+E0067811,P001003,H03-D5,2025-11-17 00:00:00,2025-11-18 00:00:00,Inpatient,Routine,Government scheme,110.3,4365.18,5585.4,Exact duplicate
+E0021761,P011671,H01-D4,2024-08-17 00:00:00,2024-08-17 00:00:00,Outpatient,Urgent,Self-pay,23.4,1695.76,2031.98,Exact duplicate
+E0037660,P007131,H01-D2,2025-01-22 00:00:00,2025-01-22 00:00:00,Outpatient,Routine,Government scheme,139.1,1268.37,1724.92,Exact duplicate
+E0003826,P006618,H03-D5,2024-02-05 00:00:00,2024-02-07 00:00:00,Inpatient,High,Private insurance,77.0,14665.09,16143.25,Exact duplicate
+E0050281,P004273,H03-D3,2025-05-19 00:00:00,2025-05-29 00:00:00,Inpatient,Routine,Government scheme,34.8,73431.05,99331.38,Exact duplicate
+E0009772,P004600,H03-D5,2024-04-01 00:00:00,2024-04-01 00:00:00,Outpatient,High,Private insurance,34.3,1292.18,1832.31,Exact duplicate
+E0024587,P004560,H01-D4,2024-09-19 00:00:00,2024-09-24 00:00:00,Inpatient,Routine,Private insurance,110.7,45156.25,57917.79,Exact duplicate
+E0013963,P000711,H01-D5,2024-05-15 00:00:00,2024-05-15 00:00:00,Outpatient,High,Government scheme,45.2,825.35,1132.61,Exact duplicate
+E0054883,P012881,H03-D1,2025-07-07 00:00:00,2025-07-07 00:00:00,Outpatient,Routine,Self-pay,33.6,1018.79,1273.97,Exact duplicate
+E0054165,P009856,H02-D2,2025-06-29 00:00:00,2025-07-09 00:00:00,Inpatient,Routine,Private insurance,114.4,102060.32,113057.85,Exact duplicate
+E0069800,P011085,H01-D1,2025-12-04 00:00:00,2025-12-08 00:00:00,Inpatient,Routine,Private insurance,109.3,17784.91,19678.45,Exact duplicate
+E0012337,P009702,H02-D1,2024-04-28 00:00:00,2024-05-03 00:00:00,Inpatient,Urgent,Private insurance,45.8,40858.57,55755.87,Exact duplicate
+E0013287,P011742,H03-D2,2024-05-08 00:00:00,2024-05-11 00:00:00,Inpatient,Urgent,Self-pay,20.0,35898.05,48547.01,Exact duplicate
+E0026602,P000442,H01-D5,2024-10-11 00:00:00,2024-10-16 00:00:00,Inpatient,High,Self-pay,70.3,38051.26,41072.95,Exact duplicate
+E0049592,P002852,H02-D1,2025-05-12 00:00:00,2025-05-20 00:00:00,Inpatient,Urgent,Private insurance,60.6,84165.65,107261.64,Exact duplicate
+E0022183,P004674,H02-D4,2024-08-22 00:00:00,2024-08-22 00:00:00,Outpatient,High,Self-pay,5.5,1823.9,1957.34,Exact duplicate
+E0045692,P008359,H03-D5,2025-04-03 00:00:00,2025-04-03 00:00:00,Outpatient,Urgent,Private insurance,91.7,943.15,1107.75,Exact duplicate
+E0035467,P009809,H03-D5,2025-01-03 00:00:00,2025-01-03 00:00:00,Outpatient,High,Private insurance,68.0,581.81,643.7,Exact duplicate
+E0065110,P007014,H01-D1,2025-10-23 00:00:00,2025-10-28 00:00:00,Inpatient,Routine,Private insurance,17.8,53479.49,76079.54,Exact duplicate
+E0037055,P007874,H02-D1,2025-01-17 00:00:00,2025-01-17 00:00:00,Outpatient,Urgent,Self-pay,34.3,683.91,784.51,Exact duplicate
+E0063934,P001009,H01-D3,2025-10-12 00:00:00,2025-10-18 00:00:00,Inpatient,Routine,Private insurance,85.1,59396.8,82522.81,Exact duplicate
+E0060916,P010599,H02-D1,2025-09-12 00:00:00,2025-09-16 00:00:00,Inpatient,Routine,Self-pay,100.4,34851.56,38729.57,Exact duplicate
+E0034327,P000995,H01-D2,2024-12-25 00:00:00,2024-12-25 00:00:00,Outpatient,Urgent,Private insurance,139.9,766.48,872.0,Exact duplicate
+E0051655,P012430,H01-D1,2025-06-02 00:00:00,2025-06-02 00:00:00,Outpatient,Urgent,Government scheme,40.4,777.86,936.85,Exact duplicate
+E0042524,P003471,H01-D4,2025-03-06 00:00:00,2025-03-06 00:00:00,Outpatient,Routine,Government scheme,65.2,1403.54,1877.4,Exact duplicate
+E0035796,P008480,H02-D3,2025-01-06 00:00:00,2025-01-06 00:00:00,Outpatient,Routine,Self-pay,46.9,847.91,1078.84,Exact duplicate
+E0069098,P008742,H03-D2,2025-11-28 00:00:00,2025-11-28 00:00:00,Outpatient,Routine,Private insurance,60.2,1510.75,1808.61,Exact duplicate
+E0060596,P009881,H03-D2,2025-09-09 00:00:00,2025-09-09 00:00:00,Outpatient,Urgent,Self-pay,30.8,1231.7,1673.02,Exact duplicate
+E0063475,P009572,H03-D5,2025-10-08 00:00:00,2025-10-10 00:00:00,Inpatient,Urgent,Private insurance,40.8,11337.84,12257.81,Exact duplicate
+E0040669,P007810,H02-D1,2025-02-17 00:00:00,2025-02-17 00:00:00,Outpatient,High,Private insurance,17.7,937.37,1125.48,Exact duplicate
+E0058867,P012353,H03-D3,2025-08-21 00:00:00,2025-08-21 00:00:00,Outpatient,Urgent,Private insurance,81.2,1460.67,1973.2,Exact duplicate
+E0038697,P007316,H01-D2,2025-01-31 00:00:00,2025-01-31 00:00:00,Outpatient,Routine,Private insurance,50.1,1224.25,1443.68,Exact duplicate
+E0052541,P002741,H03-D1,2025-06-11 00:00:00,2025-06-13 00:00:00,Inpatient,Routine,Government scheme,26.5,10389.99,11531.65,Exact duplicate
+E0004200,P010755,H02-D1,2024-02-08 00:00:00,2024-02-08 00:00:00,Outpatient,Routine,Government scheme,70.3,790.97,1130.18,Exact duplicate
+E0068684,P011028,H01-D4,2025-11-24 00:00:00,2025-11-24 00:00:00,Outpatient,Urgent,Private insurance,70.0,2175.31,2922.72,Exact duplicate
+E0023837,P007260,H01-D2,2024-09-11 00:00:00,2024-09-14 00:00:00,Inpatient,Routine,Private insurance,169.7,18641.87,21380.5,Exact duplicate
+E0043325,P009914,H01-D3,2025-03-12 00:00:00,2025-03-12 00:00:00,Outpatient,Routine,Private insurance,99.8,1445.88,1915.59,Exact duplicate
+E0069364,P010186,H01-D5,2025-11-30 00:00:00,2025-12-01 00:00:00,Inpatient,Urgent,Government scheme,20.8,7053.37,8501.06,Exact duplicate
+E0037033,P009093,H01-D1,2025-01-17 00:00:00,2025-01-23 00:00:00,Inpatient,Urgent,Private insurance,95.6,23728.15,26914.03,Exact duplicate
+E0046760,P012955,H02-D4,2025-04-13 00:00:00,2025-04-14 00:00:00,Inpatient,Urgent,Self-pay,41.7,11791.38,12978.4,Exact duplicate
+E0018415,P012667,H02-D2,2024-07-06 00:00:00,2024-07-12 00:00:00,Inpatient,Urgent,Private insurance,23.5,60109.89,85162.04,Exact duplicate
+E0039298,P011617,H02-D5,2025-02-05 00:00:00,2025-02-08 00:00:00,Inpatient,High,Private insurance,36.2,37319.14,47004.97,Exact duplicate
+E0012878,P011176,H01-D1,2024-05-03 00:00:00,2024-05-06 00:00:00,Inpatient,Routine,Private insurance,24.2,14684.86,18181.51,Exact duplicate
+E0054148,P012535,H02-D5,2025-06-29 00:00:00,2025-06-29 00:00:00,Outpatient,Routine,Government scheme,40.7,911.2,1161.19,Exact duplicate
+E0072511,P004595,H02-D1,2025-12-28 00:00:00,2025-12-30 00:00:00,Inpatient,Urgent,Government scheme,12.0,23200.52,31786.34,Exact duplicate
+E0048705,P010153,INVALID,2025-05-02 00:00:00,2025-05-02 00:00:00,Outpatient,Routine,Self-pay,31.7,1291.03,1638.74,"Invalid key, date or category"
+E0064517,P006324,INVALID,2025-10-18 00:00:00,2025-10-19 00:00:00,Inpatient,Urgent,Private insurance,12.4,6030.07,8216.65,"Invalid key, date or category"
+E0032332,P007274,INVALID,2024-12-06 00:00:00,2024-12-07 00:00:00,Inpatient,Urgent,Self-pay,49.6,10496.14,12106.89,"Invalid key, date or category"
+E0064948,P009526,H02-D5,,2025-10-24 00:00:00,Inpatient,Urgent,Private insurance,49.5,19799.69,25221.55,"Invalid key, date or category"
+E0047806,P012139,INVALID,2025-04-24 00:00:00,2025-04-27 00:00:00,Inpatient,Urgent,Self-pay,36.8,41256.13,44678.55,"Invalid key, date or category"
+E0006164,P001422,H02-D2,2024-02-26 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Self-pay,76.4,35620.58,49392.42,"Invalid key, date or category"
+E0048636,P011575,INVALID,2025-05-02 00:00:00,2025-05-02 00:00:00,Outpatient,Urgent,Private insurance,22.8,1255.12,1433.61,"Invalid key, date or category"
+E0050991,P003007,H01-D3,,2025-06-01 00:00:00,Inpatient,High,Private insurance,30.1,25344.78,35098.15,"Invalid key, date or category"
+E0052765,P003302,INVALID,2025-06-14 00:00:00,2025-06-17 00:00:00,Inpatient,Routine,Private insurance,32.6,21596.1,25385.88,"Invalid key, date or category"
+E0043545,UNKNOWN,H03-D1,2025-03-14 00:00:00,2025-03-22 00:00:00,Inpatient,Routine,Self-pay,30.8,90843.08,111439.91,"Invalid key, date or category"
+E0016426,P005282,H03-D4,,2024-06-17 00:00:00,Inpatient,High,Government scheme,8.6,58624.9,83679.28,"Invalid key, date or category"
+E0062229,UNKNOWN,H01-D3,2025-09-25 00:00:00,2025-09-25 00:00:00,Outpatient,High,Private insurance,56.9,1110.1,1582.45,"Invalid key, date or category"
+E0032811,P011375,H02-D1,,2024-12-13 00:00:00,Inpatient,Routine,Self-pay,18.9,17809.58,25345.19,"Invalid key, date or category"
+E0026787,P004324,INVALID,2024-10-13 00:00:00,2024-10-13 00:00:00,Outpatient,Routine,Government scheme,29.0,1614.92,2101.25,"Invalid key, date or category"
+E0041774,P010795,H03-D5,2025-02-27 00:00:00,1900-01-01 00:00:00,Inpatient,High,Private insurance,41.5,28232.96,36766.83,"Invalid key, date or category"
+E0009291,P003483,H03-D3,2024-03-28 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Government scheme,46.0,34247.78,50446.79,"Invalid key, date or category"
+E0063393,P010983,H03-D4,2025-10-07 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Government scheme,108.1,935.01,1353.88,"Invalid key, date or category"
+E0065300,P007714,H03-D2,2025-10-25 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Self-pay,99.1,40036.05,48200.67,"Invalid key, date or category"
+E0070414,P012698,H02-D4,2025-12-10 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Private insurance,15.7,1632.41,1967.29,"Invalid key, date or category"
+E0050446,P008221,H01-D5,,2025-05-23 00:00:00,Inpatient,Urgent,Self-pay,142.9,14598.42,16991.94,"Invalid key, date or category"
+E0008198,P012352,H01-D1,,2024-03-22 00:00:00,Inpatient,Routine,Private insurance,21.1,31661.97,42109.24,"Invalid key, date or category"
+E0032005,UNKNOWN,H01-D3,2024-12-03 00:00:00,2024-12-04 00:00:00,Inpatient,Urgent,Government scheme,14.5,14487.03,20814.34,"Invalid key, date or category"
+E0038127,P005895,H02-D3,2025-01-26 00:00:00,1900-01-01 00:00:00,Inpatient,High,Self-pay,14.0,63013.05,76940.93,"Invalid key, date or category"
+E0051531,UNKNOWN,H01-D4,2025-06-01 00:00:00,2025-06-01 00:00:00,Outpatient,High,Self-pay,75.9,1663.17,2084.14,"Invalid key, date or category"
+E0059680,P002379,INVALID,2025-08-30 00:00:00,2025-08-30 00:00:00,Outpatient,Routine,Private insurance,17.4,604.88,741.76,"Invalid key, date or category"
+E0036216,P009601,H03-D4,2025-01-09 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Private insurance,57.5,837.12,890.91,"Invalid key, date or category"
+E0047080,P009931,INVALID,2025-04-16 00:00:00,2025-04-18 00:00:00,Inpatient,Routine,Self-pay,26.3,30515.65,40816.7,"Invalid key, date or category"
+E0037807,P005747,H03-D1,,2025-01-30 00:00:00,Inpatient,Routine,Government scheme,39.6,36603.76,47458.4,"Invalid key, date or category"
+E0022886,P009897,INVALID,2024-08-30 00:00:00,2024-08-30 00:00:00,Outpatient,Urgent,Private insurance,78.5,1236.54,1756.71,"Invalid key, date or category"
+E0021487,UNKNOWN,H03-D3,2024-08-14 00:00:00,2024-08-14 00:00:00,Outpatient,Urgent,Private insurance,8.2,1181.96,1385.79,"Invalid key, date or category"
+E0051514,P004023,INVALID,2025-06-01 00:00:00,2025-06-08 00:00:00,Inpatient,Routine,Self-pay,6.6,42013.51,58631.52,"Invalid key, date or category"
+E0046055,UNKNOWN,H02-D5,2025-04-07 00:00:00,2025-04-07 00:00:00,Outpatient,High,Private insurance,96.6,577.3,747.6,"Invalid key, date or category"
+E0062585,P007192,H02-D1,2025-09-29 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Self-pay,22.0,16346.34,20139.97,"Invalid key, date or category"
+E0026301,P002030,H03-D1,,2024-10-10 00:00:00,Inpatient,Urgent,Self-pay,76.6,19607.24,24335.22,"Invalid key, date or category"
+E0037151,P010171,H03-D4,2025-01-18 00:00:00,1900-01-01 00:00:00,Outpatient,High,Private insurance,11.7,1847.28,2115.14,"Invalid key, date or category"
+E0043135,P007356,INVALID,2025-03-11 00:00:00,2025-03-14 00:00:00,Inpatient,Routine,Private insurance,10.0,33420.89,43674.79,"Invalid key, date or category"
+E0011213,P001242,H02-D1,,2024-04-21 00:00:00,Inpatient,Routine,Self-pay,65.0,22963.35,33597.51,"Invalid key, date or category"
+E0011007,UNKNOWN,H01-D2,2024-04-14 00:00:00,2024-04-14 00:00:00,Outpatient,High,Private insurance,41.5,1662.73,1842.15,"Invalid key, date or category"
+E0057334,P010495,H01-D1,2025-08-03 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Self-pay,30.0,581.4,756.3,"Invalid key, date or category"
+E0010321,P008406,H01-D3,2024-04-07 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Government scheme,46.9,22160.83,26800.85,"Invalid key, date or category"
+E0016870,P001050,H01-D3,,2024-06-20 00:00:00,Inpatient,Routine,Self-pay,92.9,27505.72,31973.23,"Invalid key, date or category"
+E0014172,P012373,H02-D2,,2024-05-21 00:00:00,Inpatient,Routine,Private insurance,8.5,23518.27,32923.69,"Invalid key, date or category"
+E0056965,P009845,H01-D1,2025-07-30 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Private insurance,33.3,78522.74,84483.48,"Invalid key, date or category"
+E0036494,P007697,INVALID,2025-01-12 00:00:00,2025-01-12 00:00:00,Outpatient,Urgent,Government scheme,47.6,1168.94,1710.24,"Invalid key, date or category"
+E0037869,UNKNOWN,H02-D4,2025-01-24 00:00:00,2025-02-01 00:00:00,Inpatient,Urgent,Self-pay,59.9,57118.41,66592.99,"Invalid key, date or category"
+E0063061,P009440,H02-D4,,2025-10-03 00:00:00,Outpatient,Routine,Government scheme,50.2,534.3,730.1,"Invalid key, date or category"
+E0063901,UNKNOWN,H01-D4,2025-10-12 00:00:00,2025-10-12 00:00:00,Outpatient,Routine,Self-pay,97.8,1254.94,1771.96,"Invalid key, date or category"
+E0018677,P000446,INVALID,2024-07-10 00:00:00,2024-07-11 00:00:00,Inpatient,Urgent,Self-pay,44.3,15774.14,21424.32,"Invalid key, date or category"
+E0063440,P008662,H01-D4,2025-10-07 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Self-pay,29.9,26357.65,30867.07,"Invalid key, date or category"
+E0017318,P005767,INVALID,2024-06-23 00:00:00,2024-06-26 00:00:00,Inpatient,Routine,Private insurance,48.2,41672.17,49643.1,"Invalid key, date or category"
+E0021035,P006864,H01-D5,,2024-08-08 00:00:00,Outpatient,Urgent,Self-pay,28.6,641.24,855.1,"Invalid key, date or category"
+E0029872,P001014,H01-D1,2024-11-13 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Self-pay,23.8,993.75,1074.47,"Invalid key, date or category"
+E0069679,P009489,H03-D1,,2025-12-08 00:00:00,Inpatient,Routine,Self-pay,64.0,45201.33,59133.44,"Invalid key, date or category"
+E0015062,P008302,INVALID,2024-05-28 00:00:00,2024-05-28 00:00:00,Outpatient,Urgent,Private insurance,87.2,1620.48,1985.88,"Invalid key, date or category"
+E0038020,P006742,H01-D3,,2025-01-30 00:00:00,Inpatient,Urgent,Self-pay,54.5,47626.95,54129.67,"Invalid key, date or category"
+E0034758,P001786,INVALID,2024-12-28 00:00:00,2024-12-28 00:00:00,Outpatient,High,Self-pay,61.5,785.18,856.41,"Invalid key, date or category"
+E0017181,P009041,INVALID,2024-06-21 00:00:00,2024-06-24 00:00:00,Inpatient,Urgent,Government scheme,52.5,19956.97,21579.23,"Invalid key, date or category"
+E0058607,P010181,H02-D4,,2025-08-18 00:00:00,Outpatient,Routine,Private insurance,28.7,1087.24,1388.53,"Invalid key, date or category"
+E0013262,P010754,INVALID,2024-05-07 00:00:00,2024-05-09 00:00:00,Inpatient,Urgent,Private insurance,25.7,21928.27,29147.75,"Invalid key, date or category"
+E0001846,P001646,INVALID,2024-01-17 00:00:00,2024-01-17 00:00:00,Outpatient,Routine,Private insurance,52.9,739.04,1039.71,"Invalid key, date or category"
+E0048036,P005051,INVALID,2025-04-26 00:00:00,2025-04-27 00:00:00,Inpatient,Routine,Government scheme,17.6,7115.92,9632.16,"Invalid key, date or category"
+E0063825,UNKNOWN,H03-D5,2025-10-11 00:00:00,2025-10-12 00:00:00,Inpatient,Urgent,Private insurance,34.1,6689.64,9768.72,"Invalid key, date or category"
+E0054628,P004576,INVALID,2025-07-04 00:00:00,2025-07-07 00:00:00,Inpatient,Urgent,Private insurance,20.7,20585.27,25979.06,"Invalid key, date or category"
+E0006788,P002096,INVALID,2024-03-03 00:00:00,2024-03-03 00:00:00,Outpatient,Routine,Self-pay,34.2,929.53,1307.98,"Invalid key, date or category"
+E0029653,P012222,H01-D3,2024-11-11 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Self-pay,58.6,1215.22,1289.41,"Invalid key, date or category"
+E0034071,UNKNOWN,H01-D3,2024-12-22 00:00:00,2024-12-22 00:00:00,Outpatient,Routine,Private insurance,32.1,1304.58,1452.83,"Invalid key, date or category"
+E0008369,P007306,INVALID,2024-03-19 00:00:00,2024-03-23 00:00:00,Inpatient,High,Private insurance,40.2,25568.0,29073.02,"Invalid key, date or category"
+E0036211,P012330,H01-D5,2025-01-09 00:00:00,1900-01-01 00:00:00,Outpatient,Urgent,Government scheme,64.5,368.83,499.57,"Invalid key, date or category"
+E0027025,UNKNOWN,H02-D5,2024-10-16 00:00:00,2024-10-16 00:00:00,Outpatient,Urgent,Private insurance,18.7,587.73,703.22,"Invalid key, date or category"
+E0064168,P009293,INVALID,2025-10-15 00:00:00,2025-10-17 00:00:00,Inpatient,Routine,Government scheme,55.0,17422.04,25304.11,"Invalid key, date or category"
+E0071206,P007574,H02-D5,,2025-12-20 00:00:00,Inpatient,High,Private insurance,30.1,19186.33,20199.7,"Invalid key, date or category"
+E0063704,P011481,H01-D3,,2025-10-12 00:00:00,Inpatient,Urgent,Government scheme,17.2,26098.11,33305.68,"Invalid key, date or category"
+E0017991,P008631,H02-D1,,2024-07-07 00:00:00,Inpatient,Routine,Private insurance,20.9,42265.48,59681.69,"Invalid key, date or category"
+E0022008,P008048,INVALID,2024-08-20 00:00:00,2024-08-20 00:00:00,Outpatient,Urgent,Government scheme,31.1,1851.12,2478.95,"Invalid key, date or category"
+E0023859,P009596,H02-D2,2024-09-11 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Private insurance,83.8,1568.91,1735.64,"Invalid key, date or category"
+E0003969,P009499,INVALID,2024-02-06 00:00:00,2024-02-06 00:00:00,Outpatient,Urgent,Self-pay,22.7,1167.9,1557.18,"Invalid key, date or category"
+E0022967,P009785,H01-D4,,2024-08-31 00:00:00,Outpatient,High,Private insurance,32.4,2359.52,3064.35,"Invalid key, date or category"
+E0020563,UNKNOWN,H02-D5,2024-08-02 00:00:00,2024-08-02 00:00:00,Outpatient,High,Private insurance,40.7,963.89,1012.23,"Invalid key, date or category"
+E0028643,P007658,H01-D1,2024-11-01 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Government scheme,73.7,15096.1,16031.1,"Invalid key, date or category"
+E0043031,P003930,H01-D1,,2025-03-12 00:00:00,Inpatient,Routine,Private insurance,78.2,9062.88,11104.62,"Invalid key, date or category"
+E0022116,P010295,INVALID,2024-08-21 00:00:00,2024-08-27 00:00:00,Inpatient,Routine,Government scheme,124.3,51681.55,57004.77,"Invalid key, date or category"
+E0057649,P010274,H01-D5,2025-08-07 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Government scheme,117.8,23762.31,25526.59,"Invalid key, date or category"
+E0021090,P006443,INVALID,2024-08-09 00:00:00,2024-08-16 00:00:00,Inpatient,Routine,Private insurance,28.5,62894.9,66940.74,"Invalid key, date or category"
+E0013841,UNKNOWN,H01-D4,2024-05-14 00:00:00,2024-05-14 00:00:00,Outpatient,Urgent,Private insurance,186.6,1776.33,2028.68,"Invalid key, date or category"
+E0024098,UNKNOWN,H03-D3,2024-09-13 00:00:00,2024-09-13 00:00:00,Outpatient,Routine,Self-pay,56.7,1497.78,2125.17,"Invalid key, date or category"
+E0062763,P007979,H02-D5,,2025-09-30 00:00:00,Outpatient,High,Private insurance,11.2,1479.58,2107.39,"Invalid key, date or category"
+E0031248,P005034,H01-D1,2024-11-26 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Private insurance,25.5,64240.35,92534.73,"Invalid key, date or category"
+E0036667,UNKNOWN,H03-D2,2025-01-13 00:00:00,2025-01-13 00:00:00,Outpatient,Urgent,Government scheme,18.6,1632.4,1951.64,"Invalid key, date or category"
+E0041272,P000165,H01-D3,,2025-02-27 00:00:00,Inpatient,Urgent,Self-pay,36.4,26508.41,31244.7,"Invalid key, date or category"
+E0017455,P011407,H03-D1,,2024-06-25 00:00:00,Outpatient,Routine,Private insurance,38.3,878.05,1208.92,"Invalid key, date or category"
+E0031077,P001950,H02-D5,,2024-11-27 00:00:00,Inpatient,Routine,Private insurance,87.7,27480.18,39142.45,"Invalid key, date or category"
+E0069186,P003578,H02-D2,2025-11-28 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Government scheme,16.2,36862.69,52469.0,"Invalid key, date or category"
+E0065720,P006513,INVALID,2025-10-29 00:00:00,2025-11-04 00:00:00,Inpatient,Routine,Private insurance,182.9,67581.19,82517.13,"Invalid key, date or category"
+E0062599,P003047,H02-D1,,2025-09-29 00:00:00,Outpatient,Routine,Private insurance,26.8,879.42,1228.66,"Invalid key, date or category"
+E0046131,P007728,INVALID,2025-04-07 00:00:00,2025-04-10 00:00:00,Inpatient,Routine,Government scheme,15.4,16605.61,18295.17,"Invalid key, date or category"
+E0024183,P002278,H01-D1,2024-09-15 00:00:00,1900-01-01 00:00:00,Outpatient,Urgent,Private insurance,26.4,1058.55,1533.54,"Invalid key, date or category"
+E0070623,P003042,H01-D2,2025-12-11 00:00:00,1900-01-01 00:00:00,Outpatient,Urgent,Self-pay,69.6,2689.94,3430.98,"Invalid key, date or category"
+E0048450,P005991,H03-D1,,2025-05-05 00:00:00,Inpatient,Routine,Government scheme,65.4,66554.84,84620.88,"Invalid key, date or category"
+E0015160,P010072,H01-D3,2024-05-29 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Private insurance,31.6,26240.9,30278.17,"Invalid key, date or category"
+E0032025,P007799,H03-D3,,2024-12-03 00:00:00,Outpatient,Routine,Private insurance,58.9,967.1,1413.85,"Invalid key, date or category"
+E0012670,P009298,INVALID,2024-05-01 00:00:00,2024-05-01 00:00:00,Outpatient,Routine,Government scheme,21.3,2159.96,2570.08,"Invalid key, date or category"
+E0021217,P009341,H03-D4,,2024-08-10 00:00:00,Outpatient,Urgent,Government scheme,15.0,1933.32,2817.46,"Invalid key, date or category"
+E0027685,P012055,H01-D5,2024-10-23 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Self-pay,72.1,7627.4,8583.18,"Invalid key, date or category"
+E0068421,UNKNOWN,H03-D3,2025-11-22 00:00:00,2025-11-30 00:00:00,Inpatient,Urgent,Private insurance,71.4,58411.62,85962.85,"Invalid key, date or category"
+E0003726,P010755,H01-D1,,2024-02-03 00:00:00,Outpatient,Urgent,Government scheme,127.2,641.44,778.24,"Invalid key, date or category"
+E0027587,P004367,INVALID,2024-10-22 00:00:00,2024-10-22 00:00:00,Outpatient,Urgent,Private insurance,58.9,532.39,752.12,"Invalid key, date or category"
+E0032473,P012835,H02-D1,,2024-12-07 00:00:00,Outpatient,Routine,Private insurance,50.3,936.64,1038.54,"Invalid key, date or category"
+E0050943,P001574,H01-D5,2025-05-26 00:00:00,1900-01-01 00:00:00,Outpatient,Urgent,Self-pay,100.9,743.64,868.31,"Invalid key, date or category"
+E0071468,P000057,INVALID,2025-12-18 00:00:00,2025-12-18 00:00:00,Outpatient,Urgent,Self-pay,9.5,1547.18,1823.78,"Invalid key, date or category"
+E0072026,P004445,INVALID,2025-12-23 00:00:00,2025-12-23 00:00:00,Outpatient,Urgent,Government scheme,195.2,783.96,922.3,"Invalid key, date or category"
+E0058236,P001279,INVALID,2025-08-14 00:00:00,2025-08-23 00:00:00,Inpatient,Routine,Government scheme,31.7,65751.88,80711.81,"Invalid key, date or category"
+E0012915,P004525,H01-D4,,2024-05-05 00:00:00,Inpatient,Routine,Self-pay,56.8,10710.02,15035.37,"Invalid key, date or category"
+E0024672,P006518,INVALID,2024-09-20 00:00:00,2024-09-23 00:00:00,Inpatient,High,Self-pay,41.7,36258.24,52544.73,"Invalid key, date or category"
+E0024840,P000975,INVALID,2024-09-22 00:00:00,2024-10-02 00:00:00,Inpatient,Routine,Self-pay,23.0,50574.84,66544.02,"Invalid key, date or category"
+E0051156,P008846,H03-D5,2025-05-28 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Government scheme,43.3,11150.97,14523.69,"Invalid key, date or category"
+E0039590,P002033,H02-D5,2025-02-08 00:00:00,1900-01-01 00:00:00,Outpatient,Urgent,Private insurance,28.6,735.42,945.07,"Invalid key, date or category"
+E0031383,P004518,INVALID,2024-11-27 00:00:00,2024-12-01 00:00:00,Inpatient,Urgent,Self-pay,46.8,38814.05,49620.82,"Invalid key, date or category"
+E0003142,P005373,INVALID,2024-01-29 00:00:00,2024-02-03 00:00:00,Inpatient,Urgent,Private insurance,78.9,40232.14,52015.86,"Invalid key, date or category"
+E0066597,P003729,INVALID,2025-11-06 00:00:00,2025-11-06 00:00:00,Outpatient,Urgent,Self-pay,31.5,1126.32,1302.49,"Invalid key, date or category"
+E0052821,P000804,H02-D2,,2025-06-17 00:00:00,Inpatient,Routine,Private insurance,35.3,13082.54,14695.54,"Invalid key, date or category"
+E0010863,P005250,H01-D4,,2024-04-20 00:00:00,Inpatient,Routine,Self-pay,50.0,80256.14,92293.8,"Invalid key, date or category"
+E0054778,P000423,H01-D3,2025-07-06 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Self-pay,12.9,17370.14,22782.11,"Invalid key, date or category"
+E0017132,UNKNOWN,H02-D5,2024-06-21 00:00:00,2024-06-25 00:00:00,Inpatient,Urgent,Self-pay,19.6,21152.72,28457.77,"Invalid key, date or category"
+E0058086,P012615,H02-D5,2025-08-12 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Private insurance,97.1,13475.96,17392.05,"Invalid key, date or category"
+E0005024,P007269,H02-D1,,2024-02-16 00:00:00,Outpatient,Routine,Private insurance,18.4,992.72,1204.44,"Invalid key, date or category"
+E0037326,P001306,INVALID,2025-01-20 00:00:00,2025-01-25 00:00:00,Inpatient,Routine,Self-pay,99.1,36844.35,43602.01,"Invalid key, date or category"
+E0050235,P007520,INVALID,2025-05-19 00:00:00,2025-05-19 00:00:00,Outpatient,Urgent,Private insurance,56.5,2070.69,2269.25,"Invalid key, date or category"
+E0057943,P011833,H01-D1,,2025-08-11 00:00:00,Outpatient,Urgent,Government scheme,8.2,802.21,1110.92,"Invalid key, date or category"
+E0065416,P010571,INVALID,2025-10-26 00:00:00,2025-10-28 00:00:00,Inpatient,Routine,Private insurance,25.9,18247.16,21827.87,"Invalid key, date or category"
+E0063437,P011247,H03-D5,2025-10-07 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Self-pay,34.3,8438.03,11192.06,"Invalid key, date or category"
+E0051398,UNKNOWN,H03-D1,2025-05-31 00:00:00,2025-05-31 00:00:00,Outpatient,Urgent,Government scheme,31.9,1249.87,1605.41,"Invalid key, date or category"
+E0026401,P006218,INVALID,2024-10-09 00:00:00,2024-10-09 00:00:00,Outpatient,Routine,Self-pay,63.5,729.96,926.3,"Invalid key, date or category"
+E0029763,UNKNOWN,H02-D3,2024-11-12 00:00:00,2024-11-12 00:00:00,Outpatient,High,Self-pay,36.0,1653.37,2406.64,"Invalid key, date or category"
+E0045764,P010842,INVALID,2025-04-04 00:00:00,2025-04-04 00:00:00,Outpatient,Urgent,Government scheme,131.8,849.33,1228.76,"Invalid key, date or category"
+E0012766,P002354,H01-D5,2024-05-02 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Government scheme,38.2,1045.11,1389.88,"Invalid key, date or category"
+E0014271,P012575,INVALID,2024-05-19 00:00:00,2024-05-24 00:00:00,Inpatient,High,Government scheme,73.6,41803.72,54359.87,"Invalid key, date or category"
+E0033156,P007699,INVALID,2024-12-14 00:00:00,2024-12-16 00:00:00,Inpatient,Routine,Private insurance,26.8,10299.97,11811.07,"Invalid key, date or category"
+E0024296,UNKNOWN,H01-D2,2024-09-16 00:00:00,2024-09-16 00:00:00,Outpatient,Routine,Private insurance,32.0,1413.28,1986.65,"Invalid key, date or category"
+E0038251,P005133,INVALID,2025-01-27 00:00:00,2025-02-06 00:00:00,Inpatient,High,Self-pay,36.7,65970.28,75139.56,"Invalid key, date or category"
+E0022140,P001975,INVALID,2024-08-21 00:00:00,2024-08-21 00:00:00,Outpatient,High,Government scheme,75.3,2039.21,2499.36,"Invalid key, date or category"
+E0057737,P012368,H01-D1,2025-08-08 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Private insurance,90.4,54285.64,62860.45,"Invalid key, date or category"
+E0057980,P004844,H02-D4,2025-08-11 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Government scheme,46.6,60997.8,74469.65,"Invalid key, date or category"
+E0054079,P006047,INVALID,2025-06-28 00:00:00,2025-07-06 00:00:00,Inpatient,High,Self-pay,61.3,72604.06,93788.51,"Invalid key, date or category"
+E0053839,P006593,H01-D2,2025-06-26 00:00:00,1900-01-01 00:00:00,Inpatient,Routine,Self-pay,20.3,60930.85,86354.06,"Invalid key, date or category"
+E0046583,UNKNOWN,H01-D2,2025-04-11 00:00:00,2025-04-11 00:00:00,Outpatient,Routine,Government scheme,59.0,1593.95,1769.64,"Invalid key, date or category"
+E0009795,P010148,H01-D2,,2024-04-02 00:00:00,Outpatient,Routine,Government scheme,47.8,794.48,952.08,"Invalid key, date or category"
+E0023120,P007169,INVALID,2024-09-02 00:00:00,2024-09-02 00:00:00,Outpatient,Routine,Government scheme,36.8,1735.76,2199.7,"Invalid key, date or category"
+E0031876,P004430,H01-D2,2024-12-02 00:00:00,1900-01-01 00:00:00,Outpatient,Routine,Government scheme,76.7,841.74,913.13,"Invalid key, date or category"
+E0059774,UNKNOWN,H01-D2,2025-08-31 00:00:00,2025-09-14 00:00:00,Inpatient,Routine,Private insurance,88.8,63299.48,83261.04,"Invalid key, date or category"
+E0040438,P010756,H02-D4,2025-02-15 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Private insurance,17.9,70141.77,78182.37,"Invalid key, date or category"
+E0045677,P010124,H01-D2,,2025-04-14 00:00:00,Inpatient,High,Self-pay,50.3,57694.78,75872.86,"Invalid key, date or category"
+E0066772,P009523,INVALID,2025-11-08 00:00:00,2025-11-08 00:00:00,Outpatient,High,Government scheme,83.4,1219.61,1792.49,"Invalid key, date or category"
+E0004209,P006307,INVALID,2024-02-08 00:00:00,2024-02-11 00:00:00,Inpatient,Routine,Self-pay,20.7,46152.14,61100.37,"Invalid key, date or category"
+E0054042,UNKNOWN,H02-D2,2025-06-28 00:00:00,2025-06-28 00:00:00,Outpatient,Routine,Government scheme,32.4,1225.47,1412.95,"Invalid key, date or category"
+E0013722,P006342,INVALID,2024-05-12 00:00:00,2024-05-15 00:00:00,Inpatient,Routine,Self-pay,71.5,27211.94,32092.41,"Invalid key, date or category"
+E0001214,UNKNOWN,H01-D4,2024-01-11 00:00:00,2024-01-11 00:00:00,Outpatient,Urgent,Private insurance,182.2,2344.06,3192.59,"Invalid key, date or category"
+E0048506,P005759,H02-D1,,2025-05-06 00:00:00,Inpatient,Routine,Government scheme,21.3,20185.44,25830.67,"Invalid key, date or category"
+E0031160,P002491,H02-D3,,2024-12-02 00:00:00,Inpatient,Routine,Government scheme,39.1,33365.8,43704.1,"Invalid key, date or category"
+E0009720,P010886,H02-D5,2024-04-01 00:00:00,1900-01-01 00:00:00,Inpatient,Urgent,Private insurance,50.1,15050.48,19652.2,"Invalid key, date or category"
+E0016549,P003747,H02-D1,2024-06-14 00:00:00,1900-01-01 00:00:00,Outpatient,High,Self-pay,13.8,1055.52,1359.18,"Invalid key, date or category"
+E0023214,P001254,H01-D5,,2024-09-05 00:00:00,Inpatient,Urgent,Self-pay,13.8,13101.61,17754.79,"Invalid key, date or category"
+E0034204,P007692,H02-D4,,2024-12-24 00:00:00,Outpatient,Urgent,Private insurance,38.0,2105.39,2334.9,"Invalid key, date or category"
+E0035546,UNKNOWN,H02-D1,2025-01-04 00:00:00,2025-01-06 00:00:00,Inpatient,Routine,Self-pay,42.5,23854.13,34707.9,"Invalid key, date or category"
+E0038402,P008618,INVALID,2025-01-28 00:00:00,2025-01-28 00:00:00,Outpatient,Routine,Private insurance,20.5,666.22,792.22,"Invalid key, date or category"
+E0023704,UNKNOWN,H01-D3,2024-09-09 00:00:00,2024-09-12 00:00:00,Inpatient,Routine,Private insurance,32.1,21811.71,23833.77,"Invalid key, date or category"
+E0058219,UNKNOWN,H03-D2,2025-08-13 00:00:00,2025-08-13 00:00:00,Outpatient,High,Government scheme,8.4,1029.33,1516.71,"Invalid key, date or category"
+E0023372,UNKNOWN,H02-D4,2024-09-05 00:00:00,2024-09-05 00:00:00,Outpatient,Routine,Self-pay,38.1,1584.97,2214.44,"Invalid key, date or category"
+E0007114,P001969,INVALID,2024-03-06 00:00:00,2024-03-10 00:00:00,Inpatient,Urgent,Government scheme,24.2,35523.34,37608.55,"Invalid key, date or category"
+E0061371,P011364,H03-D4,,2025-09-24 00:00:00,Inpatient,Routine,Government scheme,48.9,71815.81,95077.85,"Invalid key, date or category"
+E0009247,P011127,H02-D2,,2024-03-27 00:00:00,Outpatient,Routine,Government scheme,36.1,1028.26,1521.47,"Invalid key, date or category"
+E0027490,UNKNOWN,H01-D5,2024-10-21 00:00:00,2024-10-23 00:00:00,Inpatient,Urgent,Private insurance,119.6,23423.14,33700.86,"Invalid key, date or category"
+E0057575,P007122,H03-D5,,2025-08-06 00:00:00,Outpatient,Routine,Government scheme,30.4,748.4,849.66,"Invalid key, date or category"
+E0041454,P006260,H03-D1,,2025-03-01 00:00:00,Inpatient,Routine,Government scheme,20.1,20519.85,24068.9,"Invalid key, date or category"
+E0019128,P003057,H01-D5,,2024-07-18 00:00:00,Inpatient,Routine,Self-pay,84.3,11941.99,15835.47,"Invalid key, date or category"
+E0063582,P008237,H01-D1,,2025-10-09 00:00:00,Outpatient,Routine,Government scheme,29.3,552.09,599.64,"Invalid key, date or category"
+E0042475,P006264,INVALID,2025-03-05 00:00:00,2025-03-08 00:00:00,Inpatient,Urgent,Self-pay,72.2,13661.5,14680.38,"Invalid key, date or category"
+E0066065,P003727,INVALID,2025-11-02 00:00:00,2025-11-04 00:00:00,Inpatient,Urgent,Private insurance,69.9,16406.06,19771.0,"Invalid key, date or category"
+E0003953,P011969,H03-D5,,2024-02-06 00:00:00,Outpatient,High,Government scheme,28.5,1346.24,1488.44,"Invalid key, date or category"
+E0058558,P008867,H01-D2,,2025-08-17 00:00:00,Outpatient,Urgent,Self-pay,138.9,1575.76,1807.88,"Invalid key, date or category"
+E0033869,P004848,INVALID,2024-12-20 00:00:00,2024-12-24 00:00:00,Inpatient,Routine,Self-pay,24.9,70392.14,88407.54,"Invalid key, date or category"

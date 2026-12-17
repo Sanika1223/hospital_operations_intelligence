@@ -1,0 +1,16 @@
+{
+  "encounters": 72520,
+  "inpatient_admissions": 40046,
+  "distinct_patients": 12923,
+  "avg_wait_minutes": 46.867,
+  "wait_observed_pct": 99.779,
+  "avg_inpatient_los_days": 4.828,
+  "eligible_inpatient_encounters": 38096,
+  "readmissions_30d": 11035,
+  "readmission_pct": 28.966,
+  "bed_occupancy_pct": 90.659,
+  "snapshot_coverage_pct": 99.407,
+  "billed_inr": 2001277461.58,
+  "observed_cost_inr": 1580111596.51,
+  "labor_to_schedule_pct": 102.182
+}

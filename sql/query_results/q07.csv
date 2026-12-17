@@ -1,0 +1,16 @@
+department,acuity,eligible,readmissions,readmission_pct
+General Medicine,High,1341,421,31.39
+Emergency,High,1880,558,29.68
+Emergency,Routine,2185,648,29.66
+Cardiology,Routine,4427,1309,29.57
+Orthopedics,High,806,237,29.4
+Orthopedics,Routine,3920,1151,29.36
+Neurology,Routine,2790,811,29.07
+Orthopedics,Urgent,2002,581,29.02
+Cardiology,Urgent,2330,673,28.88
+General Medicine,Urgent,3418,977,28.58
+Emergency,Urgent,3563,1017,28.54
+General Medicine,Routine,6518,1854,28.44
+Cardiology,High,823,231,28.07
+Neurology,High,585,161,27.52
+Neurology,Urgent,1508,406,26.92

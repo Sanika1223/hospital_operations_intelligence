@@ -1,0 +1,4 @@
+payer,encounters,matched_financial_encounters,billed_inr,measured_cost_inr,billed_less_cost_matched_inr
+Private insurance,30462,30443,840444689.49,663529927.16,176398892.16
+Self-pay,21778,21761,600168954.88,473762366.1,125988381.15
+Government scheme,20280,20266,560663817.21,442819303.25,117392746.85

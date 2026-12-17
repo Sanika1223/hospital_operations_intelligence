@@ -1,0 +1,74 @@
+﻿stage,table,column,logical_type,key_role,description
+raw,daily_capacity,department_id,Text,Primary key component,Fictional hospital department identifier; foreign key.
+raw,daily_capacity,snapshot_date,Date,Primary key component,Census date.
+raw,daily_capacity,staffed_beds,Number,,"Available staffed bed capacity, count (may include surge beds)."
+raw,daily_capacity,occupied_beds,Number,,"Occupied staffed beds on census date, count."
+raw,daily_capacity,scheduled_nursing_hours,Number,,Scheduled nursing hours on snapshot date.
+raw,daily_capacity,worked_nursing_hours,Number,,Observed nursing hours worked; null when unavailable.
+raw,departments,department_id,Text,Primary key component,Fictional hospital department identifier; foreign key.
+raw,departments,hospital_id,Text,,Fictional hospital identifier.
+raw,departments,hospital_name,Text,,Fictional hospital name.
+raw,departments,city,Text,,Indian city in simulation.
+raw,departments,department,Text,,Department name.
+raw,departments,licensed_beds,Number,,Nominal licensed bed capacity (count).
+raw,encounters,encounter_id,Text,Primary key component,Unique synthetic closed encounter identifier.
+raw,encounters,patient_id,Text,,Pseudonymous synthetic patient ID; no real identity.
+raw,encounters,department_id,Text,,Fictional hospital department identifier; foreign key.
+raw,encounters,admission_date,Date,,Encounter start date; active date relationship.
+raw,encounters,discharge_date,Date,,Encounter end date; inactive date relationship in Power BI.
+raw,encounters,encounter_type,Text,,Inpatient or Outpatient.
+raw,encounters,acuity,Text,,"Synthetic administrative acuity category, not clinical assessment."
+raw,encounters,payer,Text,,Synthetic billing payer category.
+raw,encounters,waiting_minutes,Number,,Observed wait in minutes; null when invalid/missing.
+raw,encounters,treatment_cost_inr,Number,,"Observed synthetic treatment cost, INR; null if invalid."
+raw,encounters,billed_amount_inr,Number,,"Simulated billed value in INR, not cash collected."
+raw,patients,patient_id,Text,Primary key component,Pseudonymous synthetic patient ID; no real identity.
+raw,patients,age_2024,Number,,Synthetic age as of base year 2024 (years).
+raw,patients,sex,Text,,Recorded synthetic category.
+raw,patients,residence,Text,,Urban or Rural simulated residence category.
+cleaned,dim_date,date,Date,Primary key component,Calendar date / relationship key.
+cleaned,dim_date,year,Number,,Calendar year.
+cleaned,dim_date,month_number,Number,,"Month sequence, 1–12."
+cleaned,dim_date,month_name,Text,,Abbreviated month label.
+cleaned,dim_date,year_month,Text,,Chronological month key (YYYY-MM).
+cleaned,dim_date,quarter,Text,,Calendar quarter label.
+cleaned,dim_date,weekday,Text,,Day of week.
+cleaned,dim_department,department_id,Text,Primary key component,Fictional hospital department identifier; foreign key.
+cleaned,dim_department,hospital_id,Text,,Fictional hospital identifier.
+cleaned,dim_department,hospital_name,Text,,Fictional hospital name.
+cleaned,dim_department,city,Text,,Indian city in simulation.
+cleaned,dim_department,department,Text,,Department name.
+cleaned,dim_department,licensed_beds,Number,,Nominal licensed bed capacity (count).
+cleaned,dim_patient,patient_id,Text,Primary key component,Pseudonymous synthetic patient ID; no real identity.
+cleaned,dim_patient,age_2024,Number,,Synthetic age as of base year 2024 (years).
+cleaned,dim_patient,sex,Text,,Recorded synthetic category.
+cleaned,dim_patient,residence,Text,,Urban or Rural simulated residence category.
+cleaned,dim_patient,age_band_2024,Text,,Grouped 2024 age category.
+cleaned,fact_capacity,department_id,Text,Primary key component,Fictional hospital department identifier; foreign key.
+cleaned,fact_capacity,snapshot_date,Date,Primary key component,Census date.
+cleaned,fact_capacity,staffed_beds,Number,,"Available staffed bed capacity, count (may include surge beds)."
+cleaned,fact_capacity,occupied_beds,Number,,"Occupied staffed beds on census date, count."
+cleaned,fact_capacity,scheduled_nursing_hours,Number,,Scheduled nursing hours on snapshot date.
+cleaned,fact_capacity,worked_nursing_hours,Number,,Observed nursing hours worked; null when unavailable.
+cleaned,fact_capacity,staff_hours_matched,Number,,"1 when both hours are suitable for comparison, else 0."
+cleaned,fact_capacity,matched_scheduled_hours,Number,,Scheduled hours on matched rows only.
+cleaned,fact_capacity,matched_worked_hours,Number,,Worked hours on matched rows only.
+cleaned,fact_capacity,available_beds,Number,,"Staffed beds less occupied beds, count."
+cleaned,fact_encounter,encounter_id,Text,Primary key component,Unique synthetic closed encounter identifier.
+cleaned,fact_encounter,patient_id,Text,Foreign key,Pseudonymous synthetic patient ID; no real identity.
+cleaned,fact_encounter,department_id,Text,Foreign key,Fictional hospital department identifier; foreign key.
+cleaned,fact_encounter,admission_date,Date,Foreign key,Encounter start date; active date relationship.
+cleaned,fact_encounter,discharge_date,Date,Foreign key,Encounter end date; inactive date relationship in Power BI.
+cleaned,fact_encounter,encounter_type,Text,,Inpatient or Outpatient.
+cleaned,fact_encounter,acuity,Text,,"Synthetic administrative acuity category, not clinical assessment."
+cleaned,fact_encounter,payer,Text,,Synthetic billing payer category.
+cleaned,fact_encounter,waiting_minutes,Number,,Observed wait in minutes; null when invalid/missing.
+cleaned,fact_encounter,treatment_cost_inr,Number,,"Observed synthetic treatment cost, INR; null if invalid."
+cleaned,fact_encounter,billed_amount_inr,Number,,"Simulated billed value in INR, not cash collected."
+cleaned,fact_encounter,length_of_stay_days,Number,,Discharge date minus admission date in whole days.
+cleaned,fact_encounter,wait_observed,Number,,"1 for valid wait measure, else 0."
+cleaned,fact_encounter,wait_over_60_flag,Number,,1 for observed wait over 60 minutes; null if wait unavailable.
+cleaned,fact_encounter,financial_matched,Number,,1 when both cost and billed amounts are available.
+cleaned,fact_encounter,billed_less_cost_inr,Number,,"Billed minus cost only for matched financial observations, INR."
+cleaned,fact_encounter,readmit_eligible,Number,,"1 for inpatient encounter discharged with 30-day follow-up window, else 0."
+cleaned,fact_encounter,readmitted_30d,Number,,"1 for next inpatient admission 1–30 days after eligible discharge, 0 otherwise, null for ineligible cohort."

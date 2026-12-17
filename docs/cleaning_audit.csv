@@ -1,0 +1,5 @@
+raw_table,clean_table,raw_rows,exact_duplicates,conflicting_key_rows,invalid_rows,clean_rows
+patients,dim_patient,13000,0,0,0,13000
+departments,dim_department,15,0,0,0,15
+encounters,fact_encounter,73130,430,0,180,72520
+daily_capacity,fact_capacity,11040,75,0,65,10900

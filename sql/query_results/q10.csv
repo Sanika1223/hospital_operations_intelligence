@@ -1,0 +1,16 @@
+hospital_name,department,occupancy_pct,wait_minutes,wait_observations
+Westside Medical Centre,Emergency,97.16,58.13,4849
+Central City Hospital,General Medicine,96.79,50.43,8778
+Central City Hospital,Emergency,96.6,68.9,6096
+Central City Hospital,Cardiology,96.3,50.09,5970
+Central City Hospital,Neurology,95.58,50.55,3964
+Westside Medical Centre,Cardiology,93.52,37.55,4789
+Lakeside Hospital,Emergency,93.32,57.53,3634
+Westside Medical Centre,Neurology,93.24,37.71,3206
+Westside Medical Centre,General Medicine,92.19,37.83,7139
+Lakeside Hospital,Neurology,88.25,37.66,2210
+Lakeside Hospital,Cardiology,87.97,37.42,3527
+Central City Hospital,Orthopedics,86.46,50.62,5392
+Westside Medical Centre,Orthopedics,84.88,37.57,4403
+Lakeside Hospital,General Medicine,81.08,37.53,5272
+Lakeside Hospital,Orthopedics,74.84,37.06,3131

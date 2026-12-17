@@ -1,0 +1,55 @@
+// Copy one complete measure at a time into Modeling > New measure.
+// For readability, group into a display folder or the relevant fact table.
+
+
+Encounters = COUNTROWS(fact_encounter)
+
+Patients = DISTINCTCOUNT(fact_encounter[patient_id])
+
+Inpatient Admissions = CALCULATE([Encounters], fact_encounter[encounter_type] = "Inpatient")
+
+Outpatient Encounters = CALCULATE([Encounters], fact_encounter[encounter_type] = "Outpatient")
+
+Inpatient Discharges = CALCULATE([Inpatient Admissions], USERELATIONSHIP(dim_date[date], fact_encounter[discharge_date]))
+
+Observed Wait Encounters = SUM(fact_encounter[wait_observed])
+
+Average Wait Minutes = AVERAGE(fact_encounter[waiting_minutes])
+
+Wait Coverage = DIVIDE([Observed Wait Encounters], [Encounters])
+
+Wait Over 60 Minutes Rate = DIVIDE(SUM(fact_encounter[wait_over_60_flag]), [Observed Wait Encounters])
+
+Average Inpatient LOS = CALCULATE(AVERAGE(fact_encounter[length_of_stay_days]), fact_encounter[encounter_type] = "Inpatient")
+
+Eligible Readmission Encounters = SUM(fact_encounter[readmit_eligible])
+
+Readmitted Within 30d = SUM(fact_encounter[readmitted_30d])
+
+Readmission Rate = DIVIDE([Readmitted Within 30d], [Eligible Readmission Encounters])
+
+Occupied Bed Days = SUM(fact_capacity[occupied_beds])
+
+Staffed Bed Days = SUM(fact_capacity[staffed_beds])
+
+Bed Occupancy Rate = DIVIDE([Occupied Bed Days], [Staffed Bed Days])
+
+Available Bed Days = SUM(fact_capacity[available_beds])
+
+Snapshot Coverage = DIVIDE(COUNTROWS(fact_capacity), COUNTROWS(dim_date) * COUNTROWS(dim_department))
+
+Nursing Schedule Ratio = DIVIDE(SUM(fact_capacity[matched_worked_hours]), SUM(fact_capacity[matched_scheduled_hours]))
+
+Work Hour Coverage = DIVIDE(SUM(fact_capacity[staff_hours_matched]), COUNTROWS(fact_capacity))
+
+Billed INR = SUM(fact_encounter[billed_amount_inr])
+
+Observed Treatment Cost INR = SUM(fact_encounter[treatment_cost_inr])
+
+Billed Less Cost INR (Matched) = SUM(fact_encounter[billed_less_cost_inr])
+
+Financial Coverage = DIVIDE(SUM(fact_encounter[financial_matched]), [Encounters])
+
+Admissions Previous Year = CALCULATE([Inpatient Admissions], DATEADD(dim_date[date], -1, YEAR))
+
+Admissions YoY = DIVIDE([Inpatient Admissions] - [Admissions Previous Year], [Admissions Previous Year])

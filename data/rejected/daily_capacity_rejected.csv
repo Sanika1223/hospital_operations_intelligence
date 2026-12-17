@@ -1,0 +1,141 @@
+department_id,snapshot_date,staffed_beds,occupied_beds,scheduled_nursing_hours,worked_nursing_hours,rejection_reason
+H01-D1,2025-03-15,40,40,188.0,171.7,Exact duplicate
+H02-D3,2025-08-25,20,11,94.0,98.6,Exact duplicate
+H02-D5,2025-08-23,7,4,32.9,30.4,Exact duplicate
+H02-D4,2025-07-10,13,11,61.1,64.6,Exact duplicate
+H01-D2,2024-11-29,32,32,150.4,145.2,Exact duplicate
+H01-D5,2024-11-20,14,14,65.8,60.3,Exact duplicate
+H03-D1,2025-02-22,26,22,122.2,122.8,Exact duplicate
+H03-D2,2025-06-25,18,15,84.6,96.6,Exact duplicate
+H02-D3,2025-03-06,19,18,89.3,85.2,Exact duplicate
+H03-D5,2025-03-20,6,4,28.2,29.7,Exact duplicate
+H03-D4,2024-01-11,11,11,51.7,55.1,Exact duplicate
+H02-D3,2024-12-01,19,18,89.3,93.9,Exact duplicate
+H02-D4,2024-05-07,13,12,61.1,55.2,Exact duplicate
+H03-D1,2025-05-19,25,24,117.5,110.6,Exact duplicate
+H02-D5,2024-10-23,10,10,47.0,54.1,Exact duplicate
+H02-D1,2025-02-18,30,30,141.0,140.7,Exact duplicate
+H02-D5,2024-11-24,11,11,51.7,58.8,Exact duplicate
+H02-D1,2024-03-03,33,33,155.1,164.1,Exact duplicate
+H02-D4,2024-09-11,13,13,61.1,68.8,Exact duplicate
+H01-D3,2025-05-01,26,26,122.2,126.2,Exact duplicate
+H02-D3,2024-02-28,18,17,84.6,91.8,Exact duplicate
+H02-D4,2024-12-26,13,13,61.1,58.4,Exact duplicate
+H03-D1,2024-06-25,25,15,117.5,105.5,Exact duplicate
+H01-D2,2024-11-08,23,22,108.1,110.7,Exact duplicate
+H02-D1,2024-04-15,28,16,131.6,151.2,Exact duplicate
+H03-D5,2025-09-10,8,8,37.6,40.5,Exact duplicate
+H01-D1,2024-03-01,36,36,169.2,164.3,Exact duplicate
+H02-D4,2024-12-25,12,12,56.4,60.0,Exact duplicate
+H03-D3,2024-08-08,14,24,65.8,65.5,Exact duplicate
+H02-D4,2024-12-14,12,10,56.4,53.2,Exact duplicate
+H01-D2,2025-03-01,26,26,122.2,134.6,Exact duplicate
+H03-D4,2024-02-04,9,5,42.3,42.5,Exact duplicate
+H01-D1,2025-05-23,38,38,178.6,198.0,Exact duplicate
+H01-D2,2025-06-02,31,31,145.7,161.5,Exact duplicate
+H01-D2,2025-09-10,28,28,131.6,119.5,Exact duplicate
+H01-D1,2025-06-22,36,36,169.2,163.2,Exact duplicate
+H03-D2,2024-07-28,16,14,75.2,78.3,Exact duplicate
+H01-D3,2025-11-28,22,22,103.4,114.8,Exact duplicate
+H03-D4,2025-08-09,10,4,47.0,50.2,Exact duplicate
+H03-D2,2024-12-13,17,17,79.9,86.2,Exact duplicate
+H01-D2,2024-07-21,24,24,112.8,109.5,Exact duplicate
+H01-D2,2024-06-30,23,14,108.1,107.9,Exact duplicate
+H01-D3,2025-02-24,23,23,108.1,108.7,Exact duplicate
+H02-D5,2024-04-16,12,12,56.4,56.7,Exact duplicate
+H02-D1,2025-01-09,29,29,136.3,153.5,Exact duplicate
+H01-D4,2025-11-23,24,24,112.8,113.9,Exact duplicate
+H02-D1,2025-05-23,27,22,126.9,113.1,Exact duplicate
+H03-D2,2025-01-02,17,17,79.9,81.8,Exact duplicate
+H01-D1,2025-06-19,38,38,178.6,204.9,Exact duplicate
+H03-D4,2025-08-25,10,9,47.0,45.9,Exact duplicate
+H02-D2,2024-08-06,18,9,84.6,96.0,Exact duplicate
+H03-D2,2025-12-05,22,22,103.4,95.1,Exact duplicate
+H02-D1,2024-11-07,36,36,169.2,165.6,Exact duplicate
+H01-D3,2024-07-03,21,15,98.7,90.1,Exact duplicate
+H01-D3,2025-03-05,29,29,136.3,150.8,Exact duplicate
+H02-D3,2024-06-13,19,10,89.3,96.2,Exact duplicate
+H01-D3,2024-06-20,20,19,94.0,102.4,Exact duplicate
+H02-D2,2024-07-17,20,15,94.0,108.8,Exact duplicate
+H01-D1,2025-08-31,28,28,131.6,135.7,Exact duplicate
+H01-D3,2025-11-13,21,20,98.7,103.4,Exact duplicate
+H02-D3,2024-12-07,17,17,79.9,82.3,Exact duplicate
+H02-D2,2024-01-03,19,13,89.3,83.7,Exact duplicate
+H01-D5,2025-07-26,10,9,47.0,45.3,Exact duplicate
+H03-D3,2024-02-15,21,21,98.7,98.2,Exact duplicate
+H03-D5,2025-12-24,9,9,42.3,40.0,Exact duplicate
+H01-D2,2024-06-02,33,33,155.1,142.8,Exact duplicate
+H03-D1,2025-05-27,25,19,117.5,131.4,Exact duplicate
+H01-D4,2025-08-19,20,20,94.0,102.1,Exact duplicate
+H02-D4,2024-12-29,13,13,61.1,69.4,Exact duplicate
+H01-D4,2025-10-14,16,13,75.2,73.6,Exact duplicate
+H01-D5,2025-10-30,19,19,89.3,93.0,Exact duplicate
+H02-D4,2024-08-26,13,12,61.1,58.7,Exact duplicate
+H03-D2,2024-10-13,19,19,89.3,90.9,Exact duplicate
+H01-D4,2024-12-15,17,17,79.9,75.7,Exact duplicate
+H01-D4,2025-09-19,14,14,65.8,75.4,Exact duplicate
+H01-D1,2024-06-15 00:00:00,-1,27,141.0,149.2,"Invalid department, date or bed counts"
+H01-D5,2024-10-14 00:00:00,11,21,51.7,49.0,"Invalid department, date or bed counts"
+H01-D4,2024-12-11 00:00:00,-1,25,117.5,107.5,"Invalid department, date or bed counts"
+H03-D3,2025-06-01 00:00:00,-1,4,70.5,79.4,"Invalid department, date or bed counts"
+H01-D5,2024-06-24 00:00:00,10,20,47.0,46.3,"Invalid department, date or bed counts"
+H02-D4,2025-03-24 00:00:00,22,32,103.4,113.4,"Invalid department, date or bed counts"
+H03-D2,2025-03-10 00:00:00,17,27,79.9,72.9,"Invalid department, date or bed counts"
+H01-D3,2024-12-23 00:00:00,-1,15,98.7,111.0,"Invalid department, date or bed counts"
+H02-D4,2025-12-18 00:00:00,19,29,89.3,92.4,"Invalid department, date or bed counts"
+H01-D4,2025-02-14 00:00:00,21,31,98.7,105.4,"Invalid department, date or bed counts"
+H01-D1,2024-03-10 00:00:00,41,51,192.7,180.2,"Invalid department, date or bed counts"
+H01-D3,2025-05-18 00:00:00,22,32,103.4,110.5,"Invalid department, date or bed counts"
+H03-D4,2024-04-26 00:00:00,9,19,42.3,48.4,"Invalid department, date or bed counts"
+H02-D1,2025-01-24 00:00:00,29,39,136.3,122.9,"Invalid department, date or bed counts"
+H02-D4,2025-05-06 00:00:00,-1,24,112.8,109.2,"Invalid department, date or bed counts"
+H01-D1,2025-03-21 00:00:00,41,51,192.7,205.6,"Invalid department, date or bed counts"
+H03-D3,2024-08-08 00:00:00,14,24,65.8,65.5,"Invalid department, date or bed counts"
+H01-D5,2024-09-03 00:00:00,-1,15,70.5,64.3,"Invalid department, date or bed counts"
+H02-D1,2025-05-22 00:00:00,-1,21,126.9,143.9,"Invalid department, date or bed counts"
+H01-D1,2025-01-21 00:00:00,45,55,211.5,191.3,"Invalid department, date or bed counts"
+H01-D1,2024-05-13 00:00:00,-1,35,164.5,167.0,"Invalid department, date or bed counts"
+H03-D5,2025-11-24 00:00:00,6,16,28.2,25.3,"Invalid department, date or bed counts"
+H01-D1,2025-04-18 00:00:00,49,59,230.3,229.8,"Invalid department, date or bed counts"
+H02-D5,2025-01-15 00:00:00,11,21,51.7,57.3,"Invalid department, date or bed counts"
+H03-D5,2024-06-24 00:00:00,6,16,28.2,29.5,"Invalid department, date or bed counts"
+H01-D5,2024-10-09 00:00:00,-1,15,70.5,78.2,"Invalid department, date or bed counts"
+H01-D2,2024-06-07 00:00:00,23,33,108.1,101.1,"Invalid department, date or bed counts"
+H03-D2,2025-06-28 00:00:00,16,26,75.2,80.0,"Invalid department, date or bed counts"
+H01-D4,2024-08-01 00:00:00,-1,17,79.9,83.7,"Invalid department, date or bed counts"
+H02-D2,2024-10-03 00:00:00,-1,26,122.2,111.9,"Invalid department, date or bed counts"
+H02-D4,2024-11-26 00:00:00,-1,18,84.6,93.6,"Invalid department, date or bed counts"
+H03-D1,2025-06-26 00:00:00,-1,11,112.8,99.4,"Invalid department, date or bed counts"
+H01-D2,2025-03-25 00:00:00,27,37,126.9,135.7,"Invalid department, date or bed counts"
+H03-D5,2024-11-28 00:00:00,7,17,32.9,30.5,"Invalid department, date or bed counts"
+H03-D4,2025-01-01 00:00:00,16,26,75.2,66.7,"Invalid department, date or bed counts"
+H01-D1,2024-12-19 00:00:00,47,57,220.9,236.1,"Invalid department, date or bed counts"
+H02-D4,2025-02-07 00:00:00,-1,20,94.0,101.1,"Invalid department, date or bed counts"
+H03-D1,2024-06-24 00:00:00,25,35,117.5,121.5,"Invalid department, date or bed counts"
+H03-D1,2024-08-28 00:00:00,-1,21,112.8,121.3,"Invalid department, date or bed counts"
+H03-D1,2025-01-03 00:00:00,31,41,145.7,134.1,"Invalid department, date or bed counts"
+H02-D5,2024-09-04 00:00:00,-1,6,32.9,30.9,"Invalid department, date or bed counts"
+H03-D3,2024-10-27 00:00:00,14,24,65.8,70.9,"Invalid department, date or bed counts"
+H02-D4,2025-11-06 00:00:00,-1,25,117.5,117.4,"Invalid department, date or bed counts"
+H03-D2,2024-01-19 00:00:00,-1,19,89.3,86.7,"Invalid department, date or bed counts"
+H01-D5,2025-11-06 00:00:00,-1,13,61.1,58.0,"Invalid department, date or bed counts"
+H02-D4,2025-04-11 00:00:00,-1,20,94.0,88.7,"Invalid department, date or bed counts"
+H01-D3,2024-09-26 00:00:00,21,31,98.7,94.4,"Invalid department, date or bed counts"
+H01-D4,2025-07-04 00:00:00,-1,15,70.5,76.7,"Invalid department, date or bed counts"
+H01-D4,2025-08-14 00:00:00,-1,20,94.0,107.3,"Invalid department, date or bed counts"
+H02-D2,2025-11-30 00:00:00,-1,16,84.6,76.2,"Invalid department, date or bed counts"
+H03-D5,2025-08-03 00:00:00,-1,11,51.7,46.5,"Invalid department, date or bed counts"
+H02-D2,2025-08-26 00:00:00,23,33,108.1,111.3,"Invalid department, date or bed counts"
+H01-D1,2024-08-02 00:00:00,-1,30,145.7,158.8,"Invalid department, date or bed counts"
+H03-D1,2025-04-15 00:00:00,-1,21,108.1,114.5,"Invalid department, date or bed counts"
+H02-D4,2025-11-12 00:00:00,20,30,94.0,107.9,"Invalid department, date or bed counts"
+H02-D1,2024-11-27 00:00:00,-1,27,131.6,134.1,"Invalid department, date or bed counts"
+H01-D2,2024-10-17 00:00:00,-1,24,112.8,102.9,"Invalid department, date or bed counts"
+H01-D1,2024-11-01 00:00:00,36,46,169.2,156.1,"Invalid department, date or bed counts"
+H03-D2,2024-06-07 00:00:00,20,30,94.0,98.2,"Invalid department, date or bed counts"
+H02-D1,2025-09-18 00:00:00,26,36,122.2,121.8,"Invalid department, date or bed counts"
+H02-D2,2025-02-24 00:00:00,-1,17,94.0,108.5,"Invalid department, date or bed counts"
+H02-D1,2024-04-24 00:00:00,31,41,145.7,160.7,"Invalid department, date or bed counts"
+H01-D3,2024-10-01 00:00:00,22,32,103.4,96.1,"Invalid department, date or bed counts"
+H01-D1,2025-06-03 00:00:00,-1,32,150.4,152.0,"Invalid department, date or bed counts"
+H03-D4,2024-10-04 00:00:00,11,21,51.7,53.9,"Invalid department, date or bed counts"

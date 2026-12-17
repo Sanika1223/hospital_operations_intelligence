@@ -1,0 +1,16 @@
+hospital_name,department,occupied_bed_days,staffed_bed_days,occupancy_pct
+Westside Medical Centre,Emergency,7261,7473,97.16
+Central City Hospital,General Medicine,25113,25945,96.79
+Central City Hospital,Emergency,9159,9481,96.6
+Central City Hospital,Cardiology,18664,19381,96.3
+Central City Hospital,Neurology,12938,13536,95.58
+Westside Medical Centre,Cardiology,14931,15966,93.52
+Lakeside Hospital,Emergency,5445,5835,93.32
+Westside Medical Centre,Neurology,10224,10965,93.24
+Westside Medical Centre,General Medicine,20561,22304,92.19
+Lakeside Hospital,Neurology,7078,8020,88.25
+Lakeside Hospital,Cardiology,11395,12954,87.97
+Central City Hospital,Orthopedics,14051,16251,86.46
+Westside Medical Centre,Orthopedics,12031,14174,84.88
+Lakeside Hospital,General Medicine,14965,18457,81.08
+Lakeside Hospital,Orthopedics,8635,11538,74.84

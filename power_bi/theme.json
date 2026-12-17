@@ -1,0 +1,36 @@
+{
+  "name": "Healthcare | Blue Teal",
+  "dataColors": [
+    "#173C61",
+    "#42B7AC",
+    "#7DB6BD",
+    "#94A7BB",
+    "#E28B63",
+    "#556D83",
+    "#B8D8D4",
+    "#627D93"
+  ],
+  "background": "#F2F6F7",
+  "foreground": "#172C3B",
+  "tableAccent": "#42B7AC",
+  "good": "#258D75",
+  "neutral": "#D7A447",
+  "bad": "#B84A4A",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#172C3B"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 10,
+      "color": "#334B5B"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#173C61"
+    }
+  }
+}
